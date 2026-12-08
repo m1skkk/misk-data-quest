@@ -1,0 +1,1001 @@
+track_id,title,artist,genre,release_year,duration_sec,bpm,danceability,energy,acousticness,streams_millions
+T0001,Silent Fire,Pixelhead,Acoustic,2020,190,91,0.31,0.24,0.64,34.7
+T0002,Neon Static,June Harbor,EDM,2008,215,142,0.98,0.64,0.33,75.97
+T0003,Broken Fire,The Paper Kites Club,R&B,2011,260,95,0.38,0.56,0.34,20.75
+T0004,Electric Rain,Static Bloom,Indie,2017,,110,0.5,0.36,0.44,56.1
+T0005,Neon Tides,Kai & The Comets,Rock,2021,179,114,0.2,0.74,0.22,73.57
+T0006,Golden Static,Ruby Saint,Rock,2020,166,130,0.61,0.5,0.53,294.16
+T0007,Lost Fire,Marlo,Indie,2018,224,124,0.52,0.52,0.51,85.26
+T0008,Wild Lights,Velvet Room,Rock,2009,314,131,0.41,0.49,0.38,11.31
+T0009,Silent Fire,Ruby Saint,EDM,2010,231,125,0.84,0.62,0.39,74.3
+T0010,Velvet Tides,The Paper Kites Club,Pop,2018,286,118,0.76,0.45,0.53,205.35
+T0011,Neon Echoes,Ruby Saint,Pop,2022,210,123,0.44,0.6,0.53,114.39
+T0012,Silent Rain,Velvet Room,Rock,2020,182,130,0.43,0.69,0.32,139.77
+T0013,Lost Signals,Velvet Room,Hip-Hop,2025,201,95,0.72,0.5,0.58,207.41
+T0014,Broken Fire,The Paper Kites Club,EDM,2024,195,135,0.75,0.64,0.32,1577.37
+T0015,Midnight Signals,Orbit Kids,Acoustic,2018,152,110,0.22,0.58,0.56,154.9
+T0016,Broken Rain,Pixelhead,EDM,2008,283,121,0.81,0.55,0.34,127.77
+T0017,Broken Signals,June Harbor,R&B,2007,245,63,0.6,0.74,0.3,86.18
+T0018,Wild Lights,Nova Lane,Rock,2015,197,131,0.5,0.73,0.35,61.58
+T0019,Velvet Signals,The Paper Kites Club,Acoustic,2020,193,81,0.41,0.05,0.7,112.4
+T0020,Midnight Skyline,Velvet Room,Hip-Hop,2009,238,83,0.72,0.65,0.35,123.81
+T0021,Neon Signals,Marlo,EDM,2021,199,121,0.98,0.67,0.32,166.99
+T0022,Velvet Echoes,Lumen,Pop,2025,178,126,0.75,0.52,0.5,243.69
+T0023,Silent Echoes,Static Bloom,Rock,2014,224,120,0.44,0.59,0.23,59.16
+T0024,Golden Hearts,Marlo,Acoustic,2012,263,86,0.45,0.37,0.63,52.82
+T0025,Velvet Roads,Kai & The Comets,Hip-Hop,2006,273,96,0.58,0.8,0.16,31.9
+T0026,Midnight Dreams,Ruby Saint,EDM,2021,243,129,0.73,0.53,0.49,216.57
+T0027,Velvet Hearts,Nova Lane,Rock,2005,230,119,0.54,0.67,0.22,13.03
+T0028,Lost Lights,Kai & The Comets,Indie,2020,171,107,0.59,0.33,0.74,57.86
+T0029,Broken Roads,Velvet Room,EDM,2018,164,148,0.69,0.76,0.31,201.92
+T0030,Silent Signals,Marlo,Indie,2022,188,100,0.48,0.15,0.7,237.31
+T0031,Neon Rain,Static Bloom,R&B,2024,240,82,0.46,0.2,0.68,62.37
+T0032,Neon Lights,Velvet Room,Hip-Hop,2018,153,91,0.63,0.55,0.45,40.71
+T0033,Broken Hearts,DJ Mango,EDM,2022,190,147,0.86,0.42,0.79,467.59
+T0034,Golden Lights,Velvet Room,Pop,2006,247,113,0.74,0.69,0.31,209.97
+T0035,Paper Skyline,June Harbor,R&B,2023,187,83,0.45,0.66,0.23,70.43
+T0036,Neon Skyline,Kai & The Comets,R&B,2020,182,98,0.73,0.35,0.65,153.78
+T0037,Electric Echoes,Ruby Saint,Hip-Hop,2008,255,97,0.83,0.78,0.35,372.41
+T0038,Silent Signals,June Harbor,Indie,2024,159,116,0.64,0.66,0.32,430.91
+T0039,Golden Fire,Velvet Room,Acoustic,2024,202,86,0.49,0.4,0.57,68.11
+T0040,Broken Waves,Nova Lane,Indie,2008,245,117,0.6,0.56,0.3,39.71
+T0041,Summer Fire,Ruby Saint,Pop,2010,254,101,0.82,0.42,0.41,141.52
+T0042,Wild Skyline,Pixelhead,EDM,2025,209,142,0.98,0.77,0.21,921.52
+T0043,Broken Echoes,June Harbor,R&B,2009,262,103,0.61,0.64,0.33,108.57
+T0044,Sugar Waves,Pixelhead,Rock,2012,,126,0.24,0.56,0.47,
+T0045,Electric Tides,Lumen,R&B,2009,278,97,0.59,0.54,0.62,181.55
+T0046,Sugar Skyline,Nova Lane,Indie,2019,195,126,0.43,0.49,0.48,108.59
+T0047,Sugar Lights,Lumen,Rock,2007,199,111,0.51,0.4,0.76,48.03
+T0048,Golden Roads,DJ Mango,Pop,2025,184,121,0.54,0.61,0.4,195.62
+T0049,Midnight Waves,Marlo,Acoustic,2007,177,115,0.35,0.42,0.81,13.75
+T0050,Sugar Echoes,Lumen,Hip-Hop,2021,205,96,0.86,0.4,0.67,229.52
+T0051,Velvet Waves,June Harbor,EDM,2006,226,121,0.78,0.72,0.27,155.8
+T0052,Paper Echoes,Pixelhead,R&B,2015,214,82,0.7,0.64,0.45,95.4
+T0053,Summer Static,June Harbor,Indie,2023,195,102,0.54,0.68,0.37,169.8
+T0054,Velvet Signals,Orbit Kids,Rock,2009,221,123,0.4,0.55,0.42,12.22
+T0055,Silent Roads,June Harbor,EDM,2015,255,152,0.75,0.61,0.32,75.71
+T0056,Summer Skyline,Ruby Saint,Hip-Hop,2025,174,100,0.75,0.59,0.39,229.34
+T0057,Silent Lights,Orbit Kids,Acoustic,2025,165,104,0.49,0.43,0.66,121.99
+T0058,Golden Fire,DJ Mango,Hip-Hop,2012,242,104,0.82,0.66,0.35,139.76
+T0059,Summer Lights,Static Bloom,Hip-Hop,2016,169,109,0.75,0.67,0.37,173.23
+T0060,Golden Rain,The Paper Kites Club,Hip-Hop,2019,189,77,0.84,0.69,0.27,72.61
+T0061,Paper Dreams,June Harbor,Acoustic,2018,191,126,0.42,0.38,0.61,82.75
+T0062,Midnight Dreams,Ruby Saint,R&B,2007,291,114,0.8,0.4,0.66,54.45
+T0063,Broken Roads,June Harbor,Hip-Hop,2007,184,86,0.84,0.46,0.59,553.52
+T0064,Silent Signals,Kai & The Comets,Rock,2008,248,141,0.41,0.59,0.45,89.08
+T0065,Electric Rain,DJ Mango,Acoustic,2005,252,104,0.24,0.24,0.83,16.94
+T0066,Lost Static,June Harbor,R&B,2019,188,88,0.72,0.6,0.29,140.92
+T0067,Wild Rain,June Harbor,Pop,2013,181,127,0.7,0.48,0.57,79.11
+T0068,Silent Static,Static Bloom,EDM,2018,212,121,0.86,0.47,0.4,160.49
+T0069,Midnight Lights,Orbit Kids,Indie,2006,253,112,0.58,0.42,0.59,49.95
+T0070,Midnight Fire,Lumen,R&B,2021,241,88,0.86,0.69,0.19,301.96
+T0071,Electric Rain,Orbit Kids,Rock,2012,217,142,0.6,0.53,0.57,49.09
+T0072,Velvet Waves,Ruby Saint,Hip-Hop,2016,171,105,0.77,0.51,0.73,228.6
+T0073,Midnight Skyline,Orbit Kids,Pop,2005,246,107,0.82,0.72,0.38,37.44
+T0074,Broken Hearts,Ruby Saint,Indie,2010,193,95,0.55,0.79,0.27,44.34
+T0075,Silent Signals,Velvet Room,Acoustic,2023,,96,0.5,0.13,0.82,50.5
+T0076,Broken Roads,Nova Lane,EDM,2017,226,131,0.65,0.4,0.54,20.92
+T0077,Velvet Tides,June Harbor,Rock,2012,210,136,0.46,0.45,0.47,53.82
+T0078,Sugar Static,The Paper Kites Club,Pop,2016,215,132,0.6,0.79,0.28,73.27
+T0079,Paper Dreams,Marlo,Rock,2006,260,124,0.56,0.34,0.55,121.13
+T0080,Summer Fire,The Paper Kites Club,Pop,2011,243,116,0.62,0.75,0.11,93.7
+T0081,Golden Fire,Marlo,Acoustic,2019,164,119,0.37,0.25,0.84,14.65
+T0082,Neon Waves,Marlo,Rock,2005,284,148,0.55,0.55,0.32,135.16
+T0083,Lost Signals,DJ Mango,Acoustic,2017,217,98,0.4,0.44,0.54,136.79
+T0084,Neon Waves,Velvet Room,Hip-Hop,2025,190,90,0.38,0.92,0.17,198.16
+T0085,Broken Dreams,Lumen,Indie,2015,201,127,0.8,0.77,0.13,119.82
+T0086,Broken Rain,Pixelhead,Pop,2025,163,102,0.76,0.62,0.25,116.64
+T0087,Electric Static,Orbit Kids,Indie,2010,237,87,0.51,0.43,0.6,116.07
+T0088,Neon Static,Pixelhead,R&B,2014,227,95,0.83,0.49,0.45,182.32
+T0089,Silent Signals,Marlo,Pop,2021,196,141,0.57,0.53,0.44,58.36
+T0090,Sugar Dreams,Ruby Saint,Indie,2022,214,101,0.37,0.69,0.49,140.06
+T0091,Electric Roads,June Harbor,Rock,2023,158,115,0.46,0.46,0.59,46.97
+T0092,Sugar Signals,Ruby Saint,Indie,2019,171,106,0.43,0.63,0.34,73.18
+T0093,Golden Signals,Pixelhead,R&B,2006,213,96,0.63,0.98,0.17,89.01
+T0094,Midnight Fire,The Paper Kites Club,Acoustic,2021,232,103,0.19,0.35,0.71,21.6
+T0095,Midnight Static,Ruby Saint,Acoustic,2022,196,112,0.54,0.33,0.67,148.25
+T0096,Golden Static,Kai & The Comets,Rock,2010,169,129,0.48,0.56,0.53,73.34
+T0097,Midnight Waves,Velvet Room,Indie,2022,165,131,0.63,0.61,0.47,119.99
+T0098,Paper Static,Marlo,R&B,2006,246,85,0.55,0.46,0.57,44.22
+T0099,Velvet Fire,Pixelhead,Indie,2008,234,82,0.55,0.64,0.28,39.18
+T0100,Broken Fire,Static Bloom,Rock,2006,159,101,0.52,0.76,0.19,69.08
+T0101,Electric Tides,Lumen,R&B,2014,271,102,0.81,0.12,0.94,112.84
+T0102,Lost Static,DJ Mango,Acoustic,2010,221,110,0.28,0.34,0.58,19.08
+T0103,Sugar Hearts,Lumen,Indie,2019,162,89,0.42,0.65,0.46,91.34
+T0104,Sugar Static,Static Bloom,Pop,2019,221,129,0.98,0.63,0.28,730.53
+T0105,Wild Hearts,Velvet Room,Rock,2012,235,132,0.39,0.69,0.23,72.3
+T0106,Lost Static,Lumen,Acoustic,2014,,92,0.44,0.29,0.57,43.06
+T0107,Midnight Waves,Ruby Saint,Indie,2017,194,115,0.55,0.62,0.18,48.64
+T0108,Wild Tides,Nova Lane,Pop,2013,243,128,0.68,0.42,0.44,133.54
+T0109,Electric Dreams,Nova Lane,Rock,2005,239,121,0.57,0.49,0.59,32.76
+T0110,Sugar Tides,Static Bloom,R&B,2021,235,112,0.64,0.68,0.5,127.2
+T0111,Summer Tides,Kai & The Comets,EDM,2016,227,120,0.98,0.68,0.5,404.29
+T0112,Wild Skyline,DJ Mango,Acoustic,2014,249,118,0.38,0.31,0.65,89.47
+T0113,Sugar Hearts,Velvet Room,Acoustic,2022,214,103,0.45,0.58,0.59,50.29
+T0114,Neon Signals,Ruby Saint,Acoustic,2016,252,104,0.31,0.47,0.51,15.8
+T0115,Summer Roads,Ruby Saint,Hip-Hop,2007,276,90,0.79,0.59,0.37,76.98
+T0116,Neon Dreams,Static Bloom,Acoustic,2020,202,95,0.38,0.5,0.49,47.63
+T0117,Wild Rain,Lumen,R&B,2006,316,95,0.3,0.68,0.31,52.38
+T0118,Summer Skyline,June Harbor,Pop,2007,271,143,0.66,0.67,0.34,42.68
+T0119,Silent Waves,Nova Lane,Pop,2013,184,115,0.78,0.4,0.59,419.73
+T0120,Electric Lights,Pixelhead,Hip-Hop,2014,204,95,0.69,0.55,0.53,167.89
+T0121,Midnight Signals,Marlo,EDM,2022,218,132,0.78,0.4,0.65,374.09
+T0122,Paper Static,Static Bloom,Acoustic,2005,282,99,0.28,0.15,0.91,13.85
+T0123,Sugar Tides,June Harbor,EDM,2009,218,125,0.82,0.84,0.19,440.57
+T0124,Paper Hearts,Nova Lane,Acoustic,2016,222,111,0.5,0.54,0.46,69.15
+T0125,Summer Static,Lumen,R&B,2007,234,71,0.47,0.76,0.05,48.11
+T0126,Silent Waves,Lumen,Rock,2013,245,117,0.56,0.56,0.13,83.18
+T0127,Paper Dreams,DJ Mango,Pop,2010,238,117,0.73,0.71,0.17,104.89
+T0128,Silent Waves,Velvet Room,Hip-Hop,2009,261,111,0.64,0.72,0.35,201.93
+T0129,Golden Fire,Static Bloom,Rock,2005,280,133,0.51,0.57,0.64,37.46
+T0130,Electric Hearts,Pixelhead,Acoustic,2009,,101,0.22,0.22,0.88,50.27
+T0131,Silent Waves,DJ Mango,EDM,2007,281,118,0.83,0.4,0.64,98.27
+T0132,Broken Fire,Orbit Kids,R&B,2023,188,73,0.58,0.56,0.38,93.2
+T0133,Wild Signals,Nova Lane,EDM,2025,198,116,0.94,0.58,0.29,195.25
+T0134,Neon Lights,June Harbor,R&B,2011,227,109,0.83,0.72,0.11,64.21
+T0135,Electric Skyline,DJ Mango,Pop,2019,,121,0.69,0.38,0.59,41.07
+T0136,Wild Hearts,Lumen,Indie,2013,230,99,0.67,0.91,0.16,155.34
+T0137,Wild Lights,Nova Lane,Acoustic,2009,249,115,0.12,0.35,0.77,17.8
+T0138,Neon Static,Ruby Saint,Pop,2008,,91,0.98,0.7,0.2,69.26
+T0139,Silent Hearts,Marlo,EDM,2012,242,123,0.62,0.5,0.63,169.04
+T0140,Summer Dreams,Pixelhead,Pop,2025,214,127,0.63,0.61,0.54,170.24
+T0141,Wild Hearts,June Harbor,Rock,2015,246,124,0.38,0.75,0.27,30.27
+T0142,Lost Echoes,June Harbor,Pop,2011,233,111,0.69,0.4,0.58,125.32
+T0143,Broken Lights,Ruby Saint,Pop,2018,255,122,0.95,0.63,0.4,715.61
+T0144,Neon Hearts,Pixelhead,Acoustic,2018,214,104,0.52,0.19,0.94,166.57
+T0145,Broken Static,DJ Mango,Pop,2024,155,107,0.87,0.53,0.69,566.38
+T0146,Broken Roads,The Paper Kites Club,R&B,2021,226,72,0.69,0.68,0.5,51.8
+T0147,Wild Roads,Kai & The Comets,Rock,2025,161,110,0.56,0.56,0.47,66.48
+T0148,Neon Roads,Marlo,Indie,2008,302,115,0.69,0.54,0.43,115.03
+T0149,Wild Signals,DJ Mango,Pop,2025,174,114,0.61,0.7,0.04,522.55
+T0150,Silent Static,Ruby Saint,Indie,2010,236,104,0.45,0.62,0.47,275.65
+T0151,Paper Skyline,June Harbor,EDM,2018,174,135,0.9,0.62,0.47,386.53
+T0152,Midnight Static,Pixelhead,Indie,2008,254,115,0.59,0.85,0.18,83.93
+T0153,Sugar Roads,Ruby Saint,Hip-Hop,2019,239,94,0.79,0.8,0.1,90.45
+T0154,Silent Rain,Marlo,Indie,2014,204,117,0.6,0.64,0.56,144.94
+T0155,Sugar Skyline,Pixelhead,Pop,2005,274,124,0.83,0.25,0.82,107.15
+T0156,Summer Rain,Lumen,R&B,2023,209,78,0.6,0.81,0.15,76.41
+T0157,Wild Echoes,Marlo,EDM,2010,225,135,0.78,0.77,0.17,86.18
+T0158,Neon Waves,Orbit Kids,Hip-Hop,2012,236,80,0.94,0.23,0.86,109.42
+T0159,Midnight Signals,DJ Mango,R&B,2014,224,102,0.57,0.43,0.65,77.5
+T0160,Electric Rain,Kai & The Comets,Hip-Hop,2007,206,89,0.72,0.56,0.48,90.0
+T0161,Paper Fire,Kai & The Comets,Acoustic,2020,264,109,0.34,0.28,0.73,57.28
+T0162,Golden Lights,Ruby Saint,R&B,2012,213,76,0.58,0.43,0.4,35.93
+T0163,Wild Tides,DJ Mango,R&B,2009,235,89,0.49,0.29,0.26,238.34
+T0164,Electric Lights,Lumen,R&B,2017,190,104,0.86,0.86,0.1,747.51
+T0165,Electric Tides,Pixelhead,Acoustic,2018,225,107,0.48,0.37,0.53,76.13
+T0166,Velvet Hearts,DJ Mango,Indie,2009,267,117,0.52,0.76,0.15,51.72
+T0167,Velvet Roads,Ruby Saint,Pop,2009,225,137,0.59,0.6,0.34,79.76
+T0168,Electric Roads,Static Bloom,Pop,2018,209,140,0.58,0.56,0.53,16.49
+T0169,Neon Dreams,The Paper Kites Club,EDM,2022,222,124,0.72,0.52,0.45,133.43
+T0170,Midnight Skyline,Pixelhead,Hip-Hop,2018,176,105,0.98,0.45,0.39,292.23
+T0171,Midnight Lights,The Paper Kites Club,Pop,2017,183,113,0.7,0.65,0.34,85.9
+T0172,Silent Waves,Static Bloom,Acoustic,2022,209,68,0.53,0.52,0.38,78.66
+T0173,Wild Lights,Orbit Kids,Acoustic,2010,230,103,0.64,0.36,0.74,74.0
+T0174,Electric Roads,The Paper Kites Club,Rock,2023,199,106,0.32,0.48,0.61,17.11
+T0175,Midnight Fire,Orbit Kids,Rock,2013,257,125,0.4,0.49,0.71,33.31
+T0176,Golden Rain,The Paper Kites Club,R&B,2023,174,73,0.5,0.83,0.2,46.9
+T0177,Wild Lights,Pixelhead,Pop,2011,253,100,0.73,0.33,0.68,73.73
+T0178,Paper Static,Kai & The Comets,Indie,2006,233,121,0.51,0.56,0.35,14.14
+T0179,Broken Waves,Marlo,R&B,2014,197,80,0.8,0.53,0.7,285.55
+T0180,Midnight Skyline,Static Bloom,Rock,2022,,120,0.59,0.75,0.35,78.28
+T0181,Velvet Tides,Ruby Saint,Rock,2023,129,123,0.58,0.59,0.5,325.77
+T0182,Lost Skyline,The Paper Kites Club,Hip-Hop,2005,226,108,0.69,0.52,0.63,109.16
+T0183,Paper Waves,June Harbor,Indie,2011,267,124,0.46,0.52,0.64,
+T0184,Sugar Echoes,Velvet Room,EDM,2025,172,118,0.88,0.37,0.78,389.48
+T0185,Lost Lights,Ruby Saint,Hip-Hop,2006,250,110,0.88,0.56,0.66,630.08
+T0186,Midnight Hearts,The Paper Kites Club,Pop,2009,240,141,0.45,0.65,0.52,282.66
+T0187,Sugar Roads,June Harbor,R&B,2025,198,106,0.6,0.48,0.51,88.71
+T0188,Summer Hearts,Velvet Room,Pop,2022,159,116,0.84,0.39,0.66,348.41
+T0189,Electric Lights,The Paper Kites Club,EDM,2014,218,112,0.67,0.76,0.23,130.39
+T0190,Sugar Hearts,DJ Mango,R&B,2024,238,90,0.58,0.85,0.37,187.11
+T0191,Velvet Fire,Ruby Saint,Hip-Hop,2015,226,99,0.76,0.5,0.46,60.37
+T0192,Lost Tides,Ruby Saint,EDM,2020,185,144,0.95,0.75,0.05,253.7
+T0193,Electric Rain,Velvet Room,Indie,2024,178,90,0.35,0.44,0.7,70.76
+T0194,Summer Lights,Nova Lane,Pop,2013,201,133,0.47,0.56,0.45,43.49
+T0195,Midnight Dreams,Pixelhead,Hip-Hop,2012,263,93,0.88,0.69,0.35,438.65
+T0196,Silent Waves,Velvet Room,Pop,2020,188,129,0.75,0.41,0.49,117.39
+T0197,Broken Dreams,Ruby Saint,EDM,2007,262,149,0.77,0.64,0.16,260.99
+T0198,Paper Hearts,Orbit Kids,Pop,2020,180,116,0.9,0.66,0.64,184.59
+T0199,Lost Skyline,Orbit Kids,Acoustic,2006,297,84,0.19,0.19,0.59,46.66
+T0200,Midnight Lights,Velvet Room,R&B,2009,222,93,0.43,0.82,0.12,81.75
+T0201,Sugar Fire,Marlo,R&B,2020,226,87,0.56,0.4,0.69,93.54
+T0202,Lost Dreams,Nova Lane,EDM,2011,213,142,0.72,0.41,0.41,70.3
+T0203,Neon Echoes,June Harbor,Acoustic,2020,209,108,0.34,0.16,0.76,18.65
+T0204,Wild Roads,DJ Mango,Acoustic,2015,230,103,0.28,0.24,0.84,35.43
+T0205,Sugar Skyline,Marlo,Rock,2021,239,109,0.49,0.51,0.58,96.86
+T0206,Sugar Dreams,Kai & The Comets,EDM,2023,275,134,0.61,0.58,0.5,107.64
+T0207,Neon Waves,Static Bloom,EDM,2011,262,119,0.98,0.58,0.49,147.04
+T0208,Neon Dreams,Static Bloom,Acoustic,2011,212,103,0.33,0.48,0.31,37.89
+T0209,Velvet Waves,Kai & The Comets,Pop,2010,218,110,0.56,0.67,0.4,106.35
+T0210,Midnight Waves,Lumen,Pop,2022,247,108,0.69,0.75,0.28,266.99
+T0211,Midnight Tides,Velvet Room,Rock,2014,209,136,0.71,0.72,0.41,627.93
+T0212,Neon Dreams,DJ Mango,Acoustic,2021,213,78,0.25,0.48,0.42,38.88
+T0213,Broken Echoes,Ruby Saint,Pop,2005,243,130,0.79,0.41,0.53,42.77
+T0214,Lost Waves,Velvet Room,Acoustic,2012,267,88,0.24,0.2,0.77,14.12
+T0215,Wild Tides,Marlo,Acoustic,2006,269,97,0.27,0.17,0.91,27.14
+T0216,Broken Hearts,Nova Lane,Pop,2014,241,104,0.77,0.79,0.21,60.22
+T0217,Velvet Lights,Marlo,Pop,2015,211,124,0.68,0.42,0.68,199.82
+T0218,Wild Hearts,Marlo,Pop,2022,200,123,0.67,0.8,0.21,131.92
+T0219,Lost Echoes,Kai & The Comets,Hip-Hop,2019,193,104,0.8,0.61,0.48,72.83
+T0220,Paper Fire,Static Bloom,Acoustic,2010,277,87,0.29,0.33,0.7,44.46
+T0221,Golden Roads,Orbit Kids,R&B,2013,198,69,0.52,0.39,0.79,61.89
+T0222,Paper Rain,Pixelhead,Pop,2013,240,106,0.71,0.73,0.5,150.67
+T0223,Midnight Signals,Pixelhead,EDM,2010,264,114,0.86,0.57,0.46,463.19
+T0224,Wild Roads,Pixelhead,Indie,2006,229,103,0.52,0.52,0.68,59.24
+T0225,Paper Roads,DJ Mango,Indie,2008,247,103,0.71,0.29,0.88,104.8
+T0226,Lost Fire,Lumen,Hip-Hop,2010,226,95,0.7,0.58,0.5,111.73
+T0227,Golden Rain,Kai & The Comets,R&B,2020,248,89,0.63,0.53,0.11,43.65
+T0228,Broken Skyline,Static Bloom,EDM,2022,235,128,0.86,0.67,0.34,291.59
+T0229,Broken Echoes,Orbit Kids,Indie,2013,159,120,0.62,0.65,0.49,69.29
+T0230,Neon Tides,DJ Mango,Hip-Hop,2007,228,91,0.65,0.66,0.22,80.41
+T0231,Velvet Lights,Orbit Kids,R&B,2008,230,72,0.74,0.82,0.24,775.41
+T0232,Midnight Hearts,Marlo,Hip-Hop,2008,269,106,0.82,0.56,0.35,178.82
+T0233,Silent Skyline,Kai & The Comets,R&B,2009,272,98,0.4,0.71,0.45,89.08
+T0234,Silent Echoes,Static Bloom,Hip-Hop,2006,234,90,0.98,0.47,0.66,904.46
+T0235,Midnight Hearts,DJ Mango,R&B,2015,232,81,0.66,0.75,0.4,102.26
+T0236,Lost Rain,Kai & The Comets,Rock,2015,161,140,0.47,0.91,0.03,93.86
+T0237,Velvet Roads,Static Bloom,Hip-Hop,2006,236,74,0.71,0.31,0.61,93.84
+T0238,Velvet Waves,Pixelhead,Acoustic,2014,162,93,0.28,0.28,0.7,9.78
+T0239,Summer Fire,Marlo,EDM,2018,258,131,0.91,0.73,0.34,270.75
+T0240,Velvet Signals,Kai & The Comets,Indie,2011,272,121,0.34,0.62,0.46,67.84
+T0241,Sugar Signals,Marlo,Pop,2015,237,125,0.61,0.62,0.23,129.56
+T0242,Lost Lights,Nova Lane,Acoustic,2005,206,88,0.45,0.24,0.74,29.59
+T0243,Lost Lights,Static Bloom,EDM,2006,260,136,0.67,0.31,0.73,44.94
+T0244,Paper Waves,Ruby Saint,Hip-Hop,2010,270,100,0.74,0.61,0.32,154.01
+T0245,Wild Tides,Nova Lane,Acoustic,2018,254,112,0.42,0.2,0.96,12.08
+T0246,Velvet Roads,The Paper Kites Club,R&B,2006,296,87,0.58,0.77,0.14,249.45
+T0247,Silent Rain,Pixelhead,Acoustic,2015,137,104,0.45,0.23,0.79,43.65
+T0248,Electric Hearts,DJ Mango,Rock,2025,182,113,0.64,0.65,0.1,409.04
+T0249,Midnight Lights,Nova Lane,Indie,2006,204,115,0.7,0.62,0.48,146.38
+T0250,Lost Roads,Velvet Room,Rock,2007,217,103,0.57,0.59,0.49,96.27
+T0251,Paper Lights,Nova Lane,Acoustic,2006,227,103,0.57,0.53,0.52,29.2
+T0252,Neon Lights,Velvet Room,Hip-Hop,2016,261,72,0.64,0.3,0.73,45.51
+T0253,Sugar Fire,Pixelhead,Indie,2013,241,134,0.41,0.71,0.22,44.45
+T0254,Summer Waves,June Harbor,EDM,2006,265,146,0.63,0.59,0.38,66.23
+T0255,Paper Tides,Lumen,Pop,2005,275,141,0.78,0.4,0.61,29.1
+T0256,Silent Rain,June Harbor,Indie,2023,173,92,0.66,0.51,0.61,126.98
+T0257,Sugar Tides,Pixelhead,Pop,2005,244,110,0.87,0.47,0.35,128.34
+T0258,Summer Echoes,Pixelhead,Indie,2017,205,141,0.46,0.55,0.43,126.35
+T0259,Lost Tides,Static Bloom,Pop,2005,224,117,0.69,0.56,0.72,35.49
+T0260,Lost Roads,Velvet Room,Rock,2019,202,130,0.56,0.46,0.58,71.56
+T0261,Paper Lights,Kai & The Comets,EDM,2008,224,118,0.6,0.66,0.3,110.37
+T0262,Silent Roads,Pixelhead,Pop,2006,243,131,0.66,0.47,0.43,107.78
+T0263,Summer Static,Lumen,Acoustic,2007,229,88,0.58,0.48,0.53,128.45
+T0264,Silent Rain,Orbit Kids,Indie,2024,157,111,0.82,0.7,0.24,60.63
+T0265,Sugar Echoes,Ruby Saint,Indie,2024,167,103,0.66,0.64,0.38,231.01
+T0266,Electric Lights,Pixelhead,Acoustic,2011,208,94,0.44,0.27,0.54,38.81
+T0267,Broken Rain,The Paper Kites Club,Indie,2018,229,122,0.51,0.72,0.16,77.22
+T0268,Paper Waves,Lumen,Acoustic,2013,218,115,0.59,0.33,0.72,96.1
+T0269,Silent Roads,June Harbor,R&B,2023,162,113,0.87,0.8,0.32,531.71
+T0270,Summer Static,June Harbor,Acoustic,2021,195,82,0.31,0.1,0.77,66.06
+T0271,Wild Fire,Orbit Kids,Pop,2007,274,123,0.53,0.48,0.45,137.13
+T0272,Paper Echoes,Lumen,Pop,2013,239,124,0.61,0.81,0.01,27.89
+T0273,Velvet Dreams,Velvet Room,Acoustic,2015,204,96,0.49,0.23,0.79,128.56
+T0274,Sugar Hearts,Kai & The Comets,Pop,2008,251,113,0.63,0.54,0.4,101.79
+T0275,Velvet Hearts,Orbit Kids,R&B,2018,188,94,0.68,0.59,0.59,475.29
+T0276,Neon Lights,Nova Lane,Acoustic,2019,187,103,0.62,0.25,0.76,97.15
+T0277,Velvet Echoes,Nova Lane,Acoustic,2020,220,94,0.53,0.2,0.8,98.87
+T0278,Velvet Signals,Lumen,Rock,2024,228,124,0.49,0.5,0.39,98.38
+T0279,Broken Fire,Orbit Kids,Rock,2018,137,114,0.57,0.36,0.89,80.54
+T0280,Wild Rain,The Paper Kites Club,EDM,2010,186,128,0.84,0.55,0.46,130.49
+T0281,Paper Signals,Velvet Room,Hip-Hop,2009,234,109,0.61,0.7,0.22,211.02
+T0282,Midnight Echoes,Velvet Room,Pop,2018,154,137,0.83,0.5,0.49,309.21
+T0283,Wild Tides,Kai & The Comets,Rock,2016,205,137,0.38,0.79,0.19,128.47
+T0284,Electric Lights,Nova Lane,Acoustic,2021,210,104,0.42,0.45,0.3,16.7
+T0285,Silent Hearts,Kai & The Comets,Rock,2007,242,133,0.63,0.59,0.57,225.04
+T0286,Lost Hearts,June Harbor,R&B,2006,256,94,0.49,0.53,0.35,115.63
+T0287,Lost Tides,Lumen,Hip-Hop,2011,,88,0.82,0.64,0.29,165.7
+T0288,Sugar Echoes,Pixelhead,Pop,2007,260,118,0.87,0.56,0.53,306.87
+T0289,Sugar Roads,Marlo,Pop,2017,213,131,0.63,0.66,0.47,224.17
+T0290,Summer Static,Static Bloom,R&B,2014,249,120,0.53,0.6,0.55,58.14
+T0291,Paper Static,June Harbor,Hip-Hop,2012,255,92,0.68,0.54,0.52,73.33
+T0292,Paper Skyline,Static Bloom,Rock,2024,179,126,0.41,0.17,0.92,23.66
+T0293,Paper Signals,Orbit Kids,R&B,2008,237,88,0.82,0.78,0.32,106.99
+T0294,Golden Signals,Marlo,Indie,2005,233,106,0.79,0.72,0.26,82.27
+T0295,Velvet Tides,Pixelhead,R&B,2011,259,90,0.56,0.72,0.38,57.61
+T0296,Neon Fire,DJ Mango,EDM,2024,151,127,0.52,0.67,0.39,220.19
+T0297,Electric Rain,Kai & The Comets,Rock,2008,255,126,0.64,0.65,0.42,95.08
+T0298,Electric Skyline,The Paper Kites Club,Hip-Hop,2013,228,112,0.46,0.63,0.21,79.53
+T0299,Sugar Skyline,Ruby Saint,Acoustic,2018,196,89,0.41,0.28,0.82,76.91
+T0300,Wild Rain,Marlo,Rock,2005,300,127,0.36,0.76,0.01,41.18
+T0301,Broken Lights,Kai & The Comets,Indie,2008,276,103,0.76,0.53,0.62,180.43
+T0302,Velvet Skyline,Ruby Saint,R&B,2008,240,64,0.63,0.65,0.57,110.58
+T0303,Lost Hearts,Lumen,EDM,2018,193,110,0.68,0.56,0.34,437.83
+T0304,Electric Rain,Lumen,EDM,2013,224,134,0.78,0.56,0.28,50.11
+T0305,Broken Static,Kai & The Comets,Pop,2018,232,115,0.59,0.51,0.14,
+T0306,Summer Static,Marlo,Rock,2005,,127,0.77,0.6,0.49,116.87
+T0307,Lost Waves,Velvet Room,R&B,2018,207,85,0.68,0.53,0.43,75.58
+T0308,Paper Waves,Orbit Kids,EDM,2012,211,124,0.98,0.49,0.35,142.42
+T0309,Broken Static,DJ Mango,Indie,2008,194,118,0.69,0.47,0.56,910.49
+T0310,Paper Fire,Kai & The Comets,Rock,2014,188,130,0.49,0.64,0.27,62.02
+T0311,Paper Static,Lumen,Indie,2009,244,116,0.53,0.46,0.88,14.35
+T0312,Lost Hearts,Lumen,Acoustic,2018,225,101,0.57,0.19,0.76,100.81
+T0313,Golden Tides,Static Bloom,Pop,2009,251,110,0.76,0.58,0.42,42.61
+T0314,Velvet Fire,Lumen,Acoustic,2020,189,99,0.35,0.42,0.58,67.55
+T0315,Electric Static,Ruby Saint,Acoustic,2017,262,76,0.27,0.25,0.79,16.3
+T0316,Silent Dreams,Marlo,Hip-Hop,2020,190,87,0.69,0.84,0.17,259.92
+T0317,Midnight Echoes,Static Bloom,Indie,2021,206,109,0.29,0.84,0.26,44.17
+T0318,Silent Hearts,Kai & The Comets,Pop,2005,228,116,0.68,0.66,0.32,72.31
+T0319,Golden Waves,Pixelhead,EDM,2005,252,113,0.93,0.56,0.4,174.23
+T0320,Broken Echoes,Velvet Room,EDM,2018,280,130,0.98,0.6,0.26,417.03
+T0321,Silent Rain,Pixelhead,Rock,2016,193,124,0.36,0.49,0.48,13.75
+T0322,Golden Rain,Ruby Saint,Acoustic,2006,288,106,0.36,0.21,0.86,21.41
+T0323,Golden Echoes,Static Bloom,Rock,2019,179,113,0.5,0.44,0.29,130.23
+T0324,Summer Static,Lumen,R&B,2014,278,83,0.51,0.61,0.53,273.15
+T0325,Golden Fire,The Paper Kites Club,R&B,2008,212,97,0.6,0.54,0.62,43.48
+T0326,Summer Echoes,Marlo,Indie,2014,292,123,0.68,0.64,0.38,75.47
+T0327,Broken Echoes,Ruby Saint,EDM,2017,202,117,0.72,0.55,0.47,80.13
+T0328,Paper Roads,Nova Lane,R&B,2008,190,95,0.59,0.59,0.28,57.59
+T0329,Golden Echoes,The Paper Kites Club,Hip-Hop,2013,252,62,0.64,0.26,0.81,86.22
+T0330,Golden Lights,The Paper Kites Club,Rock,2021,174,115,0.57,0.73,0.23,64.57
+T0331,Velvet Waves,Nova Lane,Indie,2007,237,130,0.65,0.53,0.56,72.42
+T0332,Silent Waves,Pixelhead,Acoustic,2007,214,86,0.49,0.41,0.72,39.59
+T0333,Broken Static,Pixelhead,Indie,2025,186,96,0.54,0.64,0.34,135.0
+T0334,Velvet Echoes,Kai & The Comets,R&B,2011,255,78,0.58,0.67,0.26,80.16
+T0335,Midnight Signals,Orbit Kids,Acoustic,2021,183,97,0.25,0.24,0.82,15.14
+T0336,Broken Roads,DJ Mango,R&B,2010,231,83,0.68,0.63,0.32,149.68
+T0337,Golden Hearts,Ruby Saint,Rock,2015,156,127,0.56,0.58,0.57,40.01
+T0338,Midnight Rain,Kai & The Comets,Indie,2011,215,110,0.61,0.66,0.52,42.78
+T0339,Wild Waves,The Paper Kites Club,Acoustic,2006,291,92,0.3,0.56,0.5,11.6
+T0340,Summer Lights,Pixelhead,Hip-Hop,2020,205,95,0.8,0.71,0.51,397.27
+T0341,Broken Skyline,DJ Mango,Rock,2015,206,130,0.47,0.58,0.55,105.64
+T0342,Summer Fire,Orbit Kids,Rock,2016,,103,0.42,0.63,0.46,76.06
+T0343,Neon Echoes,The Paper Kites Club,EDM,2016,237,110,0.87,0.77,0.18,428.72
+T0344,Wild Static,The Paper Kites Club,EDM,2005,249,131,0.79,0.66,0.32,304.76
+T0345,Wild Waves,Velvet Room,R&B,2024,190,97,0.63,0.58,0.54,79.93
+T0346,Broken Rain,Marlo,Indie,2010,234,118,0.67,0.76,0.07,51.68
+T0347,Midnight Fire,The Paper Kites Club,R&B,2021,157,88,0.56,0.71,0.27,116.82
+T0348,Summer Skyline,Marlo,EDM,2018,216,115,0.92,0.44,0.62,123.02
+T0349,Summer Skyline,DJ Mango,EDM,2014,267,117,0.89,0.82,0.13,96.74
+T0350,Electric Skyline,Ruby Saint,Hip-Hop,2008,255,89,0.67,0.12,0.78,132.2
+T0351,Electric Dreams,DJ Mango,Rock,2007,237,128,0.46,0.83,0.14,49.32
+T0352,Neon Echoes,Lumen,Indie,2012,214,88,0.57,0.87,0.04,42.37
+T0353,Midnight Signals,The Paper Kites Club,Hip-Hop,2016,185,60,0.56,0.74,0.49,43.31
+T0354,Lost Lights,DJ Mango,EDM,2006,,115,0.96,0.83,0.09,132.35
+T0355,Broken Skyline,The Paper Kites Club,Rock,2014,236,128,0.49,0.61,0.48,106.89
+T0356,Velvet Hearts,The Paper Kites Club,Pop,2010,254,128,0.74,0.51,0.53,100.62
+T0357,Paper Dreams,Pixelhead,EDM,2016,214,133,0.8,0.42,0.73,74.36
+T0358,Sugar Fire,Marlo,Pop,2005,215,112,0.89,0.37,0.71,
+T0359,Neon Tides,Lumen,Indie,2019,162,109,0.54,0.64,0.45,172.0
+T0360,Wild Roads,Marlo,Acoustic,2018,256,89,0.33,0.24,0.6,24.42
+T0361,Golden Waves,Marlo,Rock,2019,191,116,0.46,0.68,0.26,94.71
+T0362,Sugar Skyline,Lumen,Pop,2010,230,120,0.64,0.77,0.08,79.78
+T0363,Silent Tides,Ruby Saint,R&B,2020,181,88,0.66,0.54,0.32,83.69
+T0364,Paper Lights,Marlo,R&B,2023,231,68,0.69,0.59,0.39,30.44
+T0365,Midnight Fire,Kai & The Comets,Indie,2015,214,112,0.5,0.54,0.63,33.85
+T0366,Paper Skyline,Orbit Kids,R&B,2016,230,94,0.54,0.57,0.4,96.7
+T0367,Velvet Dreams,Static Bloom,EDM,2020,244,109,0.74,0.78,0.21,104.31
+T0368,Lost Echoes,Nova Lane,Rock,2009,246,121,0.48,0.44,0.54,15.19
+T0369,Wild Lights,Static Bloom,Rock,2013,233,120,0.68,0.75,0.31,179.09
+T0370,Wild Waves,Kai & The Comets,Pop,2019,186,118,0.47,0.74,0.23,182.79
+T0371,Broken Dreams,DJ Mango,Indie,2025,184,92,0.69,0.48,0.6,50.84
+T0372,Broken Roads,Kai & The Comets,Indie,2020,221,102,0.63,0.45,0.67,53.62
+T0373,Velvet Echoes,Velvet Room,Hip-Hop,2019,247,87,0.73,0.32,0.62,159.32
+T0374,Sugar Roads,Nova Lane,R&B,2018,219,94,0.6,0.69,0.29,139.81
+T0375,Velvet Rain,Static Bloom,Acoustic,2005,266,101,0.46,0.34,0.77,43.54
+T0376,Neon Skyline,Marlo,EDM,2006,242,134,0.78,0.63,0.32,214.53
+T0377,Lost Signals,Kai & The Comets,Rock,2010,257,138,0.44,0.47,0.42,67.26
+T0378,Neon Dreams,Nova Lane,Hip-Hop,2015,174,106,0.97,0.65,0.61,1358.9
+T0379,Summer Static,Kai & The Comets,Hip-Hop,2025,177,96,0.89,0.58,0.41,170.65
+T0380,Golden Tides,Velvet Room,Hip-Hop,2009,204,105,0.82,0.45,0.73,154.12
+T0381,Neon Lights,Ruby Saint,Rock,2007,194,110,0.53,0.45,0.51,42.84
+T0382,Wild Echoes,Pixelhead,Indie,2015,192,106,0.62,0.6,0.46,49.52
+T0383,Lost Hearts,June Harbor,R&B,2005,284,101,0.83,0.35,0.57,341.71
+T0384,Electric Hearts,Lumen,R&B,2023,223,81,0.54,0.33,0.81,192.32
+T0385,Electric Fire,Pixelhead,Acoustic,2024,184,102,0.39,0.36,0.62,168.0
+T0386,Paper Fire,June Harbor,R&B,2015,224,107,0.78,0.45,0.47,132.97
+T0387,Lost Waves,DJ Mango,Pop,2021,219,124,0.66,0.52,0.5,289.4
+T0388,Paper Roads,Static Bloom,Acoustic,2009,237,104,0.37,0.22,0.66,88.12
+T0389,Velvet Tides,Velvet Room,Hip-Hop,2025,183,98,0.93,0.67,0.24,299.76
+T0390,Lost Rain,Ruby Saint,Hip-Hop,2011,286,80,0.7,0.52,0.36,68.68
+T0391,Broken Rain,Velvet Room,R&B,2021,189,78,0.68,0.72,0.26,71.31
+T0392,Velvet Dreams,The Paper Kites Club,EDM,2010,229,124,0.98,0.61,0.48,104.66
+T0393,Broken Skyline,Marlo,Acoustic,2007,282,82,0.61,0.57,0.47,57.68
+T0394,Midnight Lights,The Paper Kites Club,Indie,2015,164,127,0.51,0.76,0.22,63.61
+T0395,Wild Rain,Lumen,EDM,2007,247,124,0.98,0.71,0.47,212.25
+T0396,Sugar Signals,Nova Lane,Acoustic,2011,147,113,0.32,0.24,0.68,44.57
+T0397,Summer Static,DJ Mango,Rock,2023,219,122,0.53,0.57,0.45,62.38
+T0398,Sugar Waves,Marlo,Rock,2024,,122,0.61,0.51,0.37,497.91
+T0399,Midnight Echoes,June Harbor,EDM,2024,185,152,0.61,0.38,0.7,95.35
+T0400,Electric Dreams,Ruby Saint,Indie,2012,226,108,0.73,0.59,0.46,82.7
+T0401,Summer Roads,June Harbor,Pop,2021,233,116,0.81,0.32,0.52,206.78
+T0402,Lost Dreams,Ruby Saint,Hip-Hop,2005,245,77,0.69,0.56,0.71,126.97
+T0403,Silent Dreams,June Harbor,Pop,2013,215,125,0.59,0.69,0.16,91.66
+T0404,Wild Lights,Lumen,Hip-Hop,2014,242,99,0.81,0.39,0.63,144.22
+T0405,Wild Rain,Pixelhead,EDM,2010,231,121,0.74,0.76,0.18,157.78
+T0406,Silent Fire,DJ Mango,Hip-Hop,2009,273,107,0.57,0.35,0.57,85.2
+T0407,Broken Hearts,The Paper Kites Club,Hip-Hop,2025,121,81,0.81,0.38,0.62,343.22
+T0408,Lost Fire,Nova Lane,Rock,2024,184,120,0.28,0.59,0.35,60.72
+T0409,Paper Signals,The Paper Kites Club,Indie,2012,207,100,0.54,0.57,0.22,128.8
+T0410,Broken Dreams,Orbit Kids,Acoustic,2009,253,124,0.39,0.34,0.72,15.34
+T0411,Velvet Dreams,The Paper Kites Club,Pop,2020,191,103,0.71,0.83,0.14,328.48
+T0412,Neon Fire,Ruby Saint,Rock,2024,206,122,0.49,0.34,0.7,164.22
+T0413,Summer Lights,Velvet Room,Rock,2023,200,119,0.8,0.88,0.11,256.36
+T0414,Silent Skyline,Nova Lane,Pop,2023,207,98,0.64,0.47,0.58,199.94
+T0415,Midnight Waves,Velvet Room,Rock,2025,167,129,0.58,0.49,0.55,332.32
+T0416,Lost Echoes,June Harbor,R&B,2009,285,87,0.65,0.49,0.53,119.4
+T0417,Silent Dreams,Marlo,Rock,2017,214,121,0.65,0.43,0.65,136.82
+T0418,Sugar Rain,Velvet Room,Hip-Hop,2016,205,96,0.84,0.61,0.43,111.4
+T0419,Paper Waves,Nova Lane,Hip-Hop,2018,195,86,0.95,0.49,0.49,208.53
+T0420,Summer Dreams,Nova Lane,R&B,2006,262,85,0.66,0.48,0.3,82.05
+T0421,Neon Tides,Lumen,Hip-Hop,2011,246,110,0.87,0.57,0.05,165.47
+T0422,Golden Tides,Orbit Kids,R&B,2017,185,96,0.51,0.6,0.41,12.59
+T0423,Summer Signals,June Harbor,Indie,2019,189,115,0.8,0.5,0.42,268.29
+T0424,Lost Skyline,Orbit Kids,Pop,2020,,115,0.7,0.5,0.51,265.09
+T0425,Summer Hearts,Marlo,Acoustic,2011,271,104,0.48,0.05,1,44.94
+T0426,Broken Hearts,Orbit Kids,R&B,2006,253,85,0.53,0.75,0.1,178.83
+T0427,Neon Skyline,Orbit Kids,EDM,2024,193,131,0.79,0.64,0.42,204.41
+T0428,Summer Fire,DJ Mango,Indie,2018,186,119,0.31,0.52,0.44,422.51
+T0429,Broken Lights,Ruby Saint,Hip-Hop,2017,208,95,0.76,0.35,0.61,660.42
+T0430,Midnight Skyline,DJ Mango,EDM,2012,253,110,0.79,0.54,0.36,149.56
+T0431,Silent Roads,Orbit Kids,Hip-Hop,2007,282,83,0.59,0.61,0.52,26.94
+T0432,Lost Hearts,Marlo,R&B,2005,235,93,0.45,0.66,0.62,26.77
+T0433,Midnight Dreams,Kai & The Comets,Pop,2010,234,139,0.83,0.69,0.21,309.29
+T0434,Golden Hearts,DJ Mango,EDM,2012,216,125,0.67,0.75,0.21,820.29
+T0435,Sugar Signals,Nova Lane,Hip-Hop,2025,175,102,0.96,0.57,0.44,399.64
+T0436,Silent Skyline,Pixelhead,Rock,2017,204,143,0.74,0.69,0.27,375.24
+T0437,Silent Roads,DJ Mango,R&B,2016,207,78,0.65,0.66,0.38,131.23
+T0438,Velvet Tides,Orbit Kids,EDM,2014,214,154,0.73,0.26,0.72,272.44
+T0439,Sugar Rain,June Harbor,Rock,2013,249,132,0.36,0.59,0.45,21.13
+T0440,Velvet Tides,The Paper Kites Club,Hip-Hop,2022,163,109,0.71,0.44,0.43,138.74
+T0441,Sugar Rain,Static Bloom,Acoustic,2024,139,89,0.28,0.05,0.99,56.82
+T0442,Silent Rain,The Paper Kites Club,R&B,2017,196,81,0.28,0.59,0.29,
+T0443,Wild Tides,Kai & The Comets,EDM,2009,237,124,0.73,0.82,0.1,282.72
+T0444,Golden Roads,Static Bloom,Pop,2013,256,113,0.61,0.52,0.7,207.03
+T0445,Wild Static,Kai & The Comets,Indie,2011,223,113,0.68,0.56,0.25,199.98
+T0446,Broken Static,The Paper Kites Club,Rock,2024,186,113,0.48,0.28,0.72,48.63
+T0447,Wild Skyline,Static Bloom,Acoustic,2024,160,105,0.34,0.29,0.85,42.24
+T0448,Midnight Lights,Ruby Saint,R&B,2019,184,83,0.5,0.56,0.3,145.89
+T0449,Silent Dreams,Velvet Room,Indie,2014,216,121,0.33,0.76,0.24,46.01
+T0450,Midnight Waves,DJ Mango,Pop,2016,214,103,0.7,0.49,0.55,172.53
+T0451,Silent Echoes,Ruby Saint,Pop,2012,265,135,0.63,0.56,0.47,144.22
+T0452,Summer Echoes,Kai & The Comets,Pop,2005,246,128,0.89,0.7,0.26,624.26
+T0453,Wild Echoes,Lumen,Acoustic,2019,208,104,0.4,0.35,0.72,31.73
+T0454,Sugar Skyline,Lumen,R&B,2022,201,101,0.67,0.61,0.31,179.73
+T0455,Paper Roads,The Paper Kites Club,Indie,2012,232,111,0.51,0.74,0.09,43.27
+T0456,Paper Signals,Nova Lane,Indie,2023,230,107,0.47,0.65,0.42,42.53
+T0457,Wild Tides,Velvet Room,EDM,2023,199,100,0.92,0.69,0.47,248.01
+T0458,Lost Echoes,DJ Mango,Pop,2015,165,121,0.74,0.66,0.46,64.03
+T0459,Electric Skyline,Ruby Saint,Rock,2012,223,123,0.44,0.35,0.53,45.07
+T0460,Midnight Hearts,Static Bloom,Pop,2022,194,125,0.77,0.46,0.85,445.79
+T0461,Electric Lights,Marlo,Acoustic,2015,228,102,0.29,0.26,0.85,10.07
+T0462,Paper Waves,Velvet Room,R&B,2006,234,87,0.69,0.55,0.47,61.92
+T0463,Lost Rain,June Harbor,Hip-Hop,2014,178,101,0.7,0.69,0.31,69.93
+T0464,Neon Dreams,Nova Lane,Indie,2009,239,103,0.67,0.53,0.32,78.24
+T0465,Wild Skyline,Orbit Kids,Acoustic,2023,198,102,0.64,0.33,0.62,52.5
+T0466,Electric Waves,June Harbor,R&B,2013,283,85,0.55,0.88,0.21,155.42
+T0467,Paper Signals,Orbit Kids,Indie,2006,273,133,0.48,0.84,0.05,32.79
+T0468,Electric Fire,Lumen,EDM,2023,209,120,0.61,0.52,0.4,52.41
+T0469,Electric Rain,Marlo,Acoustic,2005,265,92,0.58,0.07,0.94,61.77
+T0470,Neon Waves,Velvet Room,Hip-Hop,2009,225,95,0.6,0.41,0.59,78.16
+T0471,Wild Roads,Lumen,R&B,2015,250,78,0.56,0.77,0.42,130.56
+T0472,Paper Roads,The Paper Kites Club,Indie,2012,216,118,0.79,0.59,0.27,96.69
+T0473,Lost Roads,Ruby Saint,Pop,2022,162,106,0.62,0.65,0.28,36.33
+T0474,Wild Echoes,Pixelhead,Acoustic,2012,215,110,0.45,0.31,0.65,65.54
+T0475,Paper Static,Kai & The Comets,R&B,2011,240,92,0.59,0.62,0.32,74.22
+T0476,Silent Dreams,Pixelhead,Pop,2012,173,118,0.62,0.59,0.4,62.75
+T0477,Summer Tides,Marlo,R&B,2014,235,87,0.62,0.38,0.57,65.89
+T0478,Golden Signals,Pixelhead,Pop,2015,185,118,0.67,0.81,0.01,116.08
+T0479,Velvet Fire,Nova Lane,Rock,2007,233,120,0.66,0.61,0.41,53.94
+T0480,Neon Roads,Orbit Kids,Hip-Hop,2011,231,104,0.7,0.59,0.52,54.53
+T0481,Velvet Dreams,Pixelhead,Hip-Hop,2020,177,88,0.88,0.48,0.45,501.05
+T0482,Wild Roads,Lumen,Hip-Hop,2013,189,100,0.59,0.78,0.3,95.94
+T0483,Electric Tides,Nova Lane,EDM,2013,241,97,0.94,0.9,0.24,558.46
+T0484,Sugar Fire,June Harbor,Pop,2012,281,112,0.66,0.16,0.8,24.32
+T0485,Paper Hearts,Nova Lane,Rock,2014,243,135,0.51,0.78,0.29,40.89
+T0486,Neon Dreams,The Paper Kites Club,Pop,2012,199,121,0.66,0.67,0.22,68.06
+T0487,Neon Dreams,Static Bloom,Rock,2023,234,102,0.45,0.36,0.68,62.62
+T0488,Silent Lights,Velvet Room,Rock,2013,234,132,0.62,0.66,0.5,91.34
+T0489,Silent Skyline,Pixelhead,Hip-Hop,2018,221,88,0.81,0.63,0.43,204.73
+T0490,Neon Static,DJ Mango,Hip-Hop,2023,216,85,0.87,0.73,0.09,595.64
+T0491,Broken Roads,Static Bloom,R&B,2017,201,119,0.85,0.62,0.28,554.62
+T0492,Midnight Lights,June Harbor,EDM,2008,299,127,0.8,0.26,0.67,87.52
+T0493,Midnight Tides,June Harbor,Rock,2018,224,135,0.43,0.67,0.32,109.58
+T0494,Golden Waves,June Harbor,R&B,2005,249,97,0.67,0.5,0.54,72.25
+T0495,Silent Roads,The Paper Kites Club,Hip-Hop,2007,255,75,0.78,0.58,0.56,128.89
+T0496,Neon Roads,Static Bloom,Pop,2006,220,111,0.6,0.79,0.18,227.46
+T0497,Paper Skyline,DJ Mango,Pop,2021,154,121,0.84,0.63,0.21,345.02
+T0498,Neon Signals,Nova Lane,EDM,2021,245,129,0.92,0.51,0.53,134.6
+T0499,Summer Dreams,Static Bloom,Hip-Hop,2006,278,97,0.79,0.66,0.39,88.49
+T0500,Midnight Echoes,Static Bloom,Indie,2013,233,93,0.65,0.67,0.34,71.0
+T0501,Sugar Waves,Ruby Saint,EDM,2021,168,126,0.98,0.29,0.58,120.91
+T0502,Broken Lights,Nova Lane,Indie,2014,195,96,0.51,0.61,0.45,98.89
+T0503,Lost Dreams,DJ Mango,Hip-Hop,2016,230,89,0.69,0.25,0.67,73.1
+T0504,Summer Skyline,June Harbor,EDM,2007,286,119,0.81,0.74,0.28,198.93
+T0505,Lost Waves,Static Bloom,Hip-Hop,2022,,100,0.75,0.46,0.47,109.18
+T0506,Golden Waves,Ruby Saint,Pop,2015,248,125,0.74,0.52,0.54,166.36
+T0507,Wild Roads,Kai & The Comets,Pop,2021,235,126,0.82,0.43,0.61,327.6
+T0508,Sugar Skyline,Ruby Saint,Rock,2015,187,129,0.65,0.38,0.71,146.01
+T0509,Paper Static,Marlo,Rock,2014,241,133,0.5,0.4,0.62,203.51
+T0510,Electric Signals,DJ Mango,Indie,2025,198,93,0.59,0.72,0.36,98.06
+T0511,Paper Fire,Pixelhead,Hip-Hop,2008,215,86,0.75,0.53,0.64,280.66
+T0512,Midnight Rain,Ruby Saint,Pop,2006,276,104,0.62,0.54,0.68,40.17
+T0513,Wild Rain,DJ Mango,Hip-Hop,2009,272,88,0.95,0.7,0.4,1015.82
+T0514,Golden Hearts,Lumen,Pop,2016,202,104,0.85,0.69,0.32,155.88
+T0515,Sugar Lights,Orbit Kids,Rock,2015,161,112,0.36,0.42,0.48,43.6
+T0516,Midnight Lights,Pixelhead,Rock,2017,203,132,0.47,0.82,0.01,175.25
+T0517,Wild Fire,Velvet Room,Indie,2019,181,101,0.61,0.73,0.35,171.65
+T0518,Neon Tides,Orbit Kids,Rock,2019,231,123,0.67,0.63,0.49,286.93
+T0519,Sugar Rain,Static Bloom,Acoustic,2022,198,100,0.51,0.3,0.7,66.6
+T0520,Wild Roads,DJ Mango,R&B,2013,206,101,0.7,0.66,0.18,257.68
+T0521,Velvet Static,Orbit Kids,Hip-Hop,2022,202,77,0.75,0.68,0.39,132.65
+T0522,Midnight Fire,Kai & The Comets,R&B,2019,226,85,0.58,0.45,0.62,61.15
+T0523,Paper Skyline,The Paper Kites Club,Indie,2007,230,105,0.41,0.45,0.56,29.74
+T0524,Electric Dreams,June Harbor,Indie,2006,247,99,0.61,0.24,0.69,60.07
+T0525,Summer Tides,Kai & The Comets,Indie,2021,210,117,0.48,0.56,0.39,44.9
+T0526,Silent Waves,The Paper Kites Club,Indie,2020,189,116,0.59,0.59,0.45,154.25
+T0527,Electric Skyline,Lumen,Indie,2006,228,120,0.44,0.54,0.27,40.79
+T0528,Midnight Lights,Ruby Saint,Hip-Hop,2019,245,90,0.6,0.71,0.34,161.74
+T0529,Neon Lights,DJ Mango,R&B,2011,228,69,0.58,0.57,0.4,
+T0530,Sugar Waves,June Harbor,Hip-Hop,2012,185,96,0.8,0.78,0.34,84.92
+T0531,Summer Fire,Static Bloom,Acoustic,2023,184,102,0.17,0.28,0.66,22.39
+T0532,Neon Static,Marlo,R&B,2008,270,77,0.73,0.54,0.34,55.97
+T0533,Sugar Signals,Ruby Saint,EDM,2023,156,118,0.77,0.66,0.32,216.23
+T0534,Electric Echoes,Orbit Kids,Pop,2015,197,105,0.85,0.65,0.24,139.27
+T0535,Lost Signals,Velvet Room,R&B,2007,245,108,0.85,0.53,0.57,103.29
+T0536,Silent Tides,Nova Lane,Rock,2024,156,131,0.46,0.78,0.08,40.75
+T0537,Paper Waves,Ruby Saint,EDM,2011,204,141,0.64,0.88,0.27,431.62
+T0538,Electric Lights,Orbit Kids,Hip-Hop,2020,206,78,0.98,0.47,0.55,209.72
+T0539,Velvet Rain,Ruby Saint,Rock,2014,234,130,0.39,0.81,0.38,36.1
+T0540,Neon Hearts,Marlo,Pop,2025,149,136,0.59,0.73,0.24,114.61
+T0541,Lost Roads,Static Bloom,Rock,2024,195,117,0.57,0.58,0.05,52.6
+T0542,Midnight Hearts,Marlo,Rock,2025,212,145,0.53,0.86,0.08,118.53
+T0543,Silent Tides,Pixelhead,R&B,2020,,126,0.63,0.8,0.2,110.18
+T0544,Velvet Roads,The Paper Kites Club,Acoustic,2007,218,83,0.43,0.45,0.37,38.19
+T0545,Velvet Lights,The Paper Kites Club,Acoustic,2019,211,85,0.42,0.29,0.95,40.56
+T0546,Broken Fire,Static Bloom,Acoustic,2009,220,108,0.32,0.43,0.67,19.85
+T0547,Golden Waves,Kai & The Comets,Rock,2018,210,136,0.52,0.65,0.5,80.42
+T0548,Velvet Skyline,Kai & The Comets,R&B,2023,211,83,0.82,0.62,0.42,70.46
+T0549,Electric Lights,Static Bloom,Indie,2023,239,119,0.51,0.67,0.44,47.82
+T0550,Lost Skyline,The Paper Kites Club,Acoustic,2007,278,109,0.65,0.32,0.66,15.4
+T0551,Paper Dreams,The Paper Kites Club,Indie,2006,247,103,0.69,0.57,0.5,
+T0552,Summer Skyline,Pixelhead,Rock,2012,217,130,0.76,0.65,0.24,320.75
+T0553,Sugar Skyline,Velvet Room,R&B,2018,225,121,0.45,0.54,0.39,98.94
+T0554,Broken Lights,DJ Mango,EDM,2014,267,156,0.9,0.4,0.81,176.07
+T0555,Summer Tides,Orbit Kids,Pop,2018,224,121,0.61,0.75,0.36,130.13
+T0556,Summer Echoes,June Harbor,R&B,2005,246,94,0.59,0.37,0.83,52.57
+T0557,Silent Lights,Static Bloom,Rock,2011,249,129,0.16,0.53,0.58,4.73
+T0558,Wild Echoes,Pixelhead,Indie,2005,268,121,0.58,0.68,0.29,154.28
+T0559,Paper Skyline,Ruby Saint,Hip-Hop,2006,264,102,0.69,0.47,0.45,92.2
+T0560,Neon Tides,Orbit Kids,Rock,2016,245,120,0.37,0.5,0.66,197.73
+T0561,Silent Roads,Velvet Room,Acoustic,2020,182,88,0.47,0.47,0.57,103.29
+T0562,Wild Dreams,Kai & The Comets,Acoustic,2014,190,81,0.52,0.53,0.22,39.68
+T0563,Wild Waves,Pixelhead,Pop,2019,177,98,0.65,0.66,0.45,18.97
+T0564,Broken Signals,Nova Lane,Hip-Hop,2008,219,93,0.78,0.51,0.38,195.36
+T0565,Midnight Skyline,Pixelhead,Indie,2013,212,122,0.43,0.52,0.44,81.64
+T0566,Neon Echoes,Orbit Kids,Hip-Hop,2016,232,99,0.8,0.54,0.42,
+T0567,Sugar Tides,Static Bloom,R&B,2022,148,88,0.59,0.72,0.29,
+T0568,Midnight Signals,Ruby Saint,Indie,2024,207,102,0.55,0.77,0.1,93.48
+T0569,Lost Roads,Orbit Kids,Pop,2017,248,102,0.85,0.3,0.89,335.76
+T0570,Silent Lights,Kai & The Comets,Hip-Hop,2013,207,95,0.61,0.73,0.23,61.46
+T0571,Golden Skyline,Kai & The Comets,Hip-Hop,2019,190,104,0.87,0.6,0.43,516.44
+T0572,Neon Tides,Pixelhead,R&B,2014,225,91,0.61,0.41,0.74,41.25
+T0573,Neon Dreams,The Paper Kites Club,R&B,2021,167,105,0.24,0.79,0.29,14.81
+T0574,Electric Skyline,Kai & The Comets,EDM,2006,249,134,0.97,0.49,0.49,220.17
+T0575,Summer Static,Kai & The Comets,Acoustic,2024,161,100,0.59,0.43,0.35,105.84
+T0576,Sugar Dreams,Ruby Saint,Pop,2022,179,138,0.59,0.64,0.35,293.57
+T0577,Summer Fire,Static Bloom,Indie,2007,176,129,0.62,0.5,0.52,35.65
+T0578,Neon Fire,Ruby Saint,Acoustic,2018,262,104,0.38,0.31,0.6,
+T0579,Sugar Rain,Pixelhead,R&B,2007,212,95,0.45,0.71,0.38,54.3
+T0580,Paper Waves,Orbit Kids,Pop,2012,266,111,0.64,0.7,0.36,55.3
+T0581,Electric Roads,Marlo,Hip-Hop,2019,146,69,0.66,0.91,0,160.39
+T0582,Golden Rain,Velvet Room,R&B,2022,177,100,0.64,0.78,0.21,120.06
+T0583,Neon Hearts,Ruby Saint,Hip-Hop,2012,191,84,0.68,0.66,0.31,137.7
+T0584,Paper Hearts,The Paper Kites Club,Pop,2023,182,134,0.91,0.48,0.73,711.6
+T0585,Silent Echoes,Velvet Room,Pop,2010,251,122,0.82,0.7,0.41,
+T0586,Silent Fire,Static Bloom,R&B,2022,164,69,0.38,0.45,0.43,
+T0587,Wild Lights,Ruby Saint,Acoustic,2013,243,78,0.44,0.37,0.72,68.42
+T0588,Neon Fire,Static Bloom,Acoustic,2007,286,103,0.42,0.3,0.72,35.72
+T0589,Velvet Lights,DJ Mango,Hip-Hop,2025,242,103,0.79,0.63,0.31,354.19
+T0590,Velvet Waves,Pixelhead,Acoustic,2019,210,102,0.31,0.22,0.82,39.47
+T0591,Silent Roads,Marlo,Rock,2006,183,116,0.63,0.79,0.23,70.89
+T0592,Velvet Signals,Orbit Kids,R&B,2013,245,92,0.67,0.27,0.69,51.68
+T0593,Wild Waves,Velvet Room,R&B,2018,217,109,0.71,0.36,0.46,131.16
+T0594,Golden Rain,Orbit Kids,Indie,2014,204,121,0.52,0.35,0.75,20.89
+T0595,Lost Dreams,Nova Lane,Indie,2016,173,103,0.59,0.71,0.27,55.33
+T0596,Velvet Static,Nova Lane,EDM,2022,216,138,0.64,0.86,0.16,122.07
+T0597,Electric Dreams,June Harbor,Indie,2016,227,103,0.65,0.36,0.74,72.72
+T0598,Velvet Signals,Marlo,Acoustic,2010,213,101,0.38,0.3,0.84,74.3
+T0599,Golden Lights,Marlo,Hip-Hop,2009,176,93,0.77,0.42,0.61,117.02
+T0600,Paper Signals,Kai & The Comets,Pop,2025,210,128,0.82,0.71,0.32,702.27
+T0601,Broken Hearts,Marlo,Acoustic,2005,256,110,0.26,0.32,0.57,24.15
+T0602,Neon Tides,June Harbor,EDM,2013,264,157,0.96,0.83,0.1,1354.1
+T0603,Sugar Hearts,The Paper Kites Club,Rock,2008,247,113,0.6,0.6,0.67,87.41
+T0604,Summer Signals,Ruby Saint,Acoustic,2006,261,73,0.37,0.23,0.97,29.94
+T0605,Broken Lights,DJ Mango,R&B,2009,238,98,0.76,0.61,0.46,48.37
+T0606,Summer Lights,Kai & The Comets,Hip-Hop,2015,145,74,0.7,0.77,0.43,29.75
+T0607,Silent Lights,Static Bloom,Pop,2021,218,105,0.67,0.37,0.61,26.38
+T0608,Golden Static,DJ Mango,Rock,2011,211,125,0.34,0.55,0.61,42.12
+T0609,Broken Fire,Marlo,Rock,2016,186,127,0.36,0.68,0.28,13.6
+T0610,Velvet Skyline,Ruby Saint,Hip-Hop,2015,252,90,0.78,0.92,0.06,116.86
+T0611,Midnight Roads,Orbit Kids,Hip-Hop,2018,203,87,0.81,0.61,0.52,437.1
+T0612,Midnight Roads,Orbit Kids,Indie,2013,248,126,0.58,0.46,0.67,105.86
+T0613,Silent Rain,Lumen,R&B,2010,264,96,0.53,0.37,0.36,38.4
+T0614,Midnight Static,Static Bloom,Rock,2024,232,122,0.55,0.8,0,127.5
+T0615,Summer Tides,Kai & The Comets,Rock,2010,226,115,0.3,0.57,0.52,41.53
+T0616,Broken Rain,Pixelhead,Indie,2017,232,87,0.34,0.7,0.45,31.45
+T0617,Velvet Hearts,Lumen,R&B,2014,189,75,0.6,0.68,0.1,72.19
+T0618,Broken Fire,Ruby Saint,Indie,2008,235,111,0.6,0.63,0.28,140.78
+T0619,Wild Fire,The Paper Kites Club,R&B,2020,190,99,0.51,0.56,0.3,37.12
+T0620,Summer Roads,The Paper Kites Club,R&B,2016,182,84,0.54,0.61,0.25,284.64
+T0621,Lost Echoes,Static Bloom,R&B,2022,170,83,0.74,0.79,0.24,137.34
+T0622,Broken Static,Velvet Room,R&B,2013,218,98,0.78,0.75,0.25,206.9
+T0623,Lost Echoes,Nova Lane,Hip-Hop,2016,180,93,0.76,0.35,0.46,179.96
+T0624,Velvet Waves,Nova Lane,Pop,2016,241,114,0.71,0.81,0.29,162.6
+T0625,Neon Skyline,Pixelhead,EDM,2008,254,149,0.78,0.59,0.54,314.48
+T0626,Silent Dreams,Velvet Room,Hip-Hop,2011,201,79,0.62,0.66,0.56,113.46
+T0627,Midnight Skyline,The Paper Kites Club,Pop,2017,205,120,0.78,0.83,0.04,232.73
+T0628,Broken Roads,Kai & The Comets,Pop,2010,232,114,0.55,0.48,0.4,76.45
+T0629,Silent Static,June Harbor,R&B,2015,223,90,0.74,0.44,0.59,131.71
+T0630,Silent Rain,Marlo,Hip-Hop,2007,223,97,0.69,0.85,0.13,136.25
+T0631,Velvet Rain,Orbit Kids,EDM,2012,226,134,0.98,0.37,0.61,167.25
+T0632,Lost Echoes,Ruby Saint,Acoustic,2006,223,91,0.53,0.33,0.54,17.55
+T0633,Sugar Echoes,Kai & The Comets,R&B,2009,228,103,0.63,0.58,0.42,33.14
+T0634,Broken Rain,Nova Lane,Acoustic,2012,185,111,0.43,0.41,0.62,6.68
+T0635,Velvet Roads,Velvet Room,Rock,2016,239,116,0.36,0.55,0.41,14.67
+T0636,Paper Fire,June Harbor,Rock,2010,231,137,0.63,0.5,0.46,66.3
+T0637,Midnight Dreams,Marlo,R&B,2019,232,75,0.5,0.42,0.53,68.23
+T0638,Electric Tides,Ruby Saint,Pop,2007,,111,0.79,0.55,0.44,66.72
+T0639,Wild Tides,DJ Mango,Acoustic,2014,238,108,0.41,0.33,0.61,30.33
+T0640,Sugar Hearts,Nova Lane,Hip-Hop,2021,209,114,0.85,0.76,0.38,977.93
+T0641,Electric Dreams,The Paper Kites Club,Indie,2009,248,112,0.59,0.6,0.4,93.15
+T0642,Electric Echoes,Nova Lane,Indie,2024,204,96,0.73,0.66,0.32,209.94
+T0643,Broken Dreams,The Paper Kites Club,Acoustic,2007,,93,0.47,0.19,0.7,73.08
+T0644,Paper Signals,Orbit Kids,Hip-Hop,2016,212,114,0.83,0.43,0.49,129.21
+T0645,Broken Lights,Velvet Room,Pop,2015,228,123,0.62,0.5,0.37,46.77
+T0646,Wild Lights,Marlo,Pop,2005,238,93,0.77,0.67,0.41,674.82
+T0647,Velvet Static,Marlo,EDM,2023,153,125,0.77,0.35,0.77,81.84
+T0648,Electric Signals,Marlo,Rock,2009,178,128,0.49,0.47,0.4,30.25
+T0649,Golden Static,Lumen,Hip-Hop,2012,215,95,0.64,0.53,0.33,111.95
+T0650,Golden Roads,Marlo,Acoustic,2019,223,81,0.45,0.3,0.87,24.95
+T0651,Wild Tides,Static Bloom,Hip-Hop,2024,191,88,0.7,0.36,0.56,58.42
+T0652,Midnight Echoes,Pixelhead,Indie,2011,240,112,0.5,0.53,0.45,36.53
+T0653,Paper Fire,The Paper Kites Club,Rock,2016,192,128,0.55,0.73,0.14,99.44
+T0654,Paper Signals,June Harbor,Indie,2012,222,110,0.5,0.52,0.38,53.8
+T0655,Broken Signals,June Harbor,Pop,2022,225,144,0.69,0.85,0,118.17
+T0656,Midnight Hearts,Pixelhead,Hip-Hop,2013,250,109,0.79,0.53,0.53,85.62
+T0657,Neon Echoes,Ruby Saint,Hip-Hop,2015,250,108,0.68,0.49,0.61,209.38
+T0658,Sugar Fire,Nova Lane,Hip-Hop,2015,180,93,0.68,0.61,0.11,144.12
+T0659,Summer Roads,Orbit Kids,R&B,2020,238,88,0.61,0.69,0.36,58.04
+T0660,Lost Signals,Marlo,Hip-Hop,2018,147,100,0.93,0.58,0.23,138.57
+T0661,Midnight Signals,Marlo,R&B,2023,170,87,0.59,0.46,0.73,12.47
+T0662,Velvet Static,June Harbor,R&B,2016,246,75,0.46,0.38,0.47,120.51
+T0663,Golden Signals,Lumen,Acoustic,2011,182,81,0.14,0.13,0.87,19.73
+T0664,Sugar Signals,Pixelhead,Rock,2017,229,121,0.32,0.47,0.55,66.65
+T0665,Paper Echoes,Marlo,Pop,2022,189,122,0.67,0.68,0.13,135.25
+T0666,Wild Static,Orbit Kids,Acoustic,2007,248,83,0.33,0.36,0.57,34.56
+T0667,Velvet Rain,DJ Mango,EDM,2014,258,117,0.8,0.62,0.31,297.42
+T0668,Velvet Dreams,The Paper Kites Club,Acoustic,2021,99,102,0.55,0.23,0.89,61.94
+T0669,Velvet Lights,Pixelhead,R&B,2005,230,84,0.49,0.51,0.59,66.79
+T0670,Paper Lights,Marlo,Hip-Hop,2017,234,77,0.63,0.55,0.49,234.43
+T0671,Neon Tides,The Paper Kites Club,EDM,2008,174,146,0.94,0.68,0.43,343.36
+T0672,Lost Skyline,Ruby Saint,Rock,2015,205,122,0.46,0.31,0.61,
+T0673,Lost Rain,Kai & The Comets,Indie,2010,226,99,0.6,0.73,0.39,170.97
+T0674,Lost Echoes,Lumen,Acoustic,2018,233,107,0.43,0.32,0.73,13.4
+T0675,Broken Skyline,Nova Lane,Hip-Hop,2023,200,92,0.64,0.64,0.56,124.84
+T0676,Neon Signals,Marlo,Hip-Hop,2016,219,92,0.67,0.48,0.54,48.78
+T0677,Silent Lights,Lumen,Pop,2011,280,112,0.83,0.77,0.42,207.02
+T0678,Golden Hearts,June Harbor,R&B,2011,243,92,0.63,0.66,0.16,254.57
+T0679,Electric Lights,Marlo,R&B,2022,211,74,0.6,0.72,0.14,198.74
+T0680,Velvet Static,June Harbor,Rock,2017,206,116,0.56,0.5,0.51,30.52
+T0681,Midnight Signals,June Harbor,Indie,2020,169,122,0.6,0.59,0.35,78.77
+T0682,Summer Signals,Orbit Kids,Rock,2012,227,125,0.41,0.61,0.25,46.6
+T0683,Neon Static,Lumen,Acoustic,2018,200,93,0.76,0.15,0.74,89.45
+T0684,Midnight Static,The Paper Kites Club,Hip-Hop,2012,248,81,0.67,0.95,0,305.12
+T0685,Summer Fire,Orbit Kids,R&B,2014,184,85,0.59,0.3,1.0,22.36
+T0686,Wild Waves,Velvet Room,R&B,2015,231,94,0.75,0.34,0.61,140.85
+T0687,Electric Waves,Orbit Kids,R&B,2008,242,90,0.53,0.66,0.34,357.72
+T0688,Silent Hearts,Pixelhead,Rock,2019,198,131,0.59,0.37,0.66,68.58
+T0689,Silent Roads,Orbit Kids,Hip-Hop,2006,273,97,0.82,0.57,0.33,132.94
+T0690,Summer Waves,The Paper Kites Club,Pop,2025,246,114,0.68,0.82,0.2,455.32
+T0691,Lost Skyline,DJ Mango,Indie,2012,231,102,0.6,0.78,0.14,231.9
+T0692,Sugar Echoes,Static Bloom,EDM,2024,153,110,0.82,0.53,0.33,97.95
+T0693,Sugar Lights,Static Bloom,Rock,2017,233,140,0.42,0.58,0.32,178.76
+T0694,Paper Hearts,Pixelhead,Rock,2010,,128,0.56,0.64,0.44,58.6
+T0695,Paper Echoes,June Harbor,Acoustic,2023,149,106,0.21,0.38,0.68,15.93
+T0696,Wild Tides,Lumen,Hip-Hop,2018,230,96,0.74,0.69,0.36,193.13
+T0697,Paper Lights,Marlo,Pop,2022,174,110,0.8,0.6,0.06,181.84
+T0698,Midnight Signals,Velvet Room,R&B,2012,288,94,0.43,0.54,0.51,55.97
+T0699,Lost Tides,DJ Mango,Pop,2012,206,133,0.63,0.57,0.46,165.89
+T0700,Golden Signals,The Paper Kites Club,Pop,2017,174,126,0.79,0.6,0.26,545.01
+T0701,Sugar Echoes,Kai & The Comets,Rock,2012,187,109,0.33,0.68,0.31,112.99
+T0702,Midnight Tides,Velvet Room,Indie,2014,205,128,0.51,0.44,0.43,24.51
+T0703,Electric Echoes,The Paper Kites Club,Hip-Hop,2009,235,99,0.72,0.59,0.33,93.06
+T0704,Velvet Signals,Ruby Saint,Hip-Hop,2020,240,104,0.67,0.45,0.67,344.39
+T0705,Wild Dreams,Orbit Kids,Rock,2019,202,111,0.47,0.63,0.34,80.71
+T0706,Neon Tides,Nova Lane,EDM,2015,,131,0.64,0.83,0.13,44.07
+T0707,Velvet Signals,Ruby Saint,Hip-Hop,2013,223,115,0.89,0.72,0.21,95.17
+T0708,Lost Fire,Static Bloom,R&B,2016,219,89,0.69,0.82,0.1,84.67
+T0709,Silent Rain,Marlo,Indie,2013,247,113,0.62,0.39,0.88,29.69
+T0710,Electric Skyline,Lumen,R&B,2012,210,87,0.71,0.45,0.62,25.42
+T0711,Summer Waves,Kai & The Comets,Indie,2005,234,133,0.43,0.29,0.46,30.15
+T0712,Sugar Echoes,Ruby Saint,Rock,2025,162,126,0.36,0.61,0.26,195.92
+T0713,Golden Lights,Nova Lane,Indie,2012,213,110,0.89,0.56,0.59,38.93
+T0714,Sugar Echoes,Nova Lane,Acoustic,2014,249,100,0.51,0.2,0.72,57.78
+T0715,Wild Tides,Ruby Saint,Rock,2012,235,113,0.37,0.36,0.7,122.41
+T0716,Velvet Skyline,June Harbor,Acoustic,2024,152,105,0.59,0.05,0.96,34.26
+T0717,Wild Tides,The Paper Kites Club,R&B,2005,243,85,0.53,0.67,0.31,36.36
+T0718,Broken Skyline,The Paper Kites Club,Indie,2015,213,106,0.28,0.86,0.1,10.19
+T0719,Velvet Echoes,Nova Lane,R&B,2005,264,68,0.64,0.58,0.56,54.25
+T0720,Paper Static,The Paper Kites Club,Hip-Hop,2009,255,83,0.66,0.38,0.55,60.26
+T0721,Silent Roads,Ruby Saint,Indie,2018,203,128,0.68,0.6,0.26,43.52
+T0722,Neon Signals,Marlo,Pop,2006,229,112,0.7,0.81,0.14,172.25
+T0723,Lost Dreams,Velvet Room,R&B,2009,232,76,0.84,0.66,0.36,144.52
+T0724,Golden Hearts,Lumen,R&B,2021,163,79,0.53,0.66,0.29,36.87
+T0725,Wild Lights,Static Bloom,Hip-Hop,2011,257,85,0.96,0.72,0.37,298.89
+T0726,Sugar Fire,Lumen,Rock,2018,191,115,0.42,0.73,0.07,61.22
+T0727,Silent Rain,Nova Lane,Rock,2023,183,133,0.52,0.86,0.23,157.02
+T0728,Midnight Roads,The Paper Kites Club,R&B,2007,277,78,0.71,0.7,0.22,151.86
+T0729,Paper Echoes,June Harbor,Rock,2023,192,140,0.4,0.8,0.21,315.2
+T0730,Velvet Waves,Static Bloom,Indie,2025,185,120,0.48,0.55,0.48,71.87
+T0731,Electric Echoes,Velvet Room,Acoustic,2025,176,91,0.23,0.18,0.87,37.35
+T0732,Broken Tides,The Paper Kites Club,Indie,2022,99,104,0.6,0.57,0.54,44.5
+T0733,Golden Rain,Ruby Saint,Indie,2021,223,126,0.4,0.19,0.95,8.65
+T0734,Wild Dreams,The Paper Kites Club,Pop,2011,209,130,0.59,0.76,0.23,154.2
+T0735,Neon Rain,June Harbor,Pop,2020,193,114,0.54,0.85,0.34,110.48
+T0736,Golden Fire,Pixelhead,EDM,2025,166,131,0.98,0.5,0.43,743.66
+T0737,Midnight Static,Velvet Room,Pop,2018,177,118,0.66,0.48,0.31,204.98
+T0738,Midnight Roads,Ruby Saint,Hip-Hop,2015,243,86,0.75,0.76,0.02,133.75
+T0739,Lost Tides,June Harbor,R&B,2021,208,94,0.3,0.79,0.3,27.09
+T0740,Electric Skyline,Lumen,EDM,2012,275,133,0.73,0.77,0.2,45.96
+T0741,Summer Static,Marlo,Acoustic,2009,209,104,0.51,0.29,0.73,22.89
+T0742,Sugar Echoes,June Harbor,Acoustic,2020,207,95,0.59,0.07,0.91,119.19
+T0743,Lost Fire,DJ Mango,Indie,2017,197,92,0.59,0.5,0.55,104.37
+T0744,Wild Echoes,The Paper Kites Club,R&B,2017,201,92,0.72,0.6,0.39,482.13
+T0745,Neon Waves,Static Bloom,Indie,2005,260,115,0.66,0.43,0.49,44.63
+T0746,Wild Static,Static Bloom,Pop,2013,199,112,0.98,0.49,0.6,139.13
+T0747,Summer Fire,DJ Mango,Rock,2022,187,113,0.69,0.57,0.51,1377.87
+T0748,Broken Tides,Lumen,Hip-Hop,2007,265,84,0.74,0.79,0.13,121.11
+T0749,Neon Lights,Lumen,Pop,2019,225,121,0.61,0.75,0.35,232.18
+T0750,Broken Fire,Velvet Room,EDM,2005,237,136,0.52,0.66,0.27,14.69
+T0751,Broken Tides,Orbit Kids,Indie,2024,178,111,0.6,0.63,0.19,156.19
+T0752,Velvet Echoes,June Harbor,Indie,2007,273,122,0.64,0.56,0.39,219.09
+T0753,Midnight Roads,Ruby Saint,R&B,2018,213,110,0.71,0.49,0.49,109.68
+T0754,Lost Waves,June Harbor,Rock,2023,147,126,0.48,0.63,0.08,156.0
+T0755,Lost Hearts,Kai & The Comets,Acoustic,2005,239,68,0.43,0.15,0.76,29.03
+T0756,Electric Hearts,Nova Lane,Indie,2023,186,107,0.27,0.83,0.2,115.67
+T0757,Sugar Waves,Orbit Kids,Pop,2009,206,135,0.54,0.65,0.31,
+T0758,Paper Dreams,Orbit Kids,Pop,2023,217,112,0.86,0.5,0.51,106.05
+T0759,Summer Waves,Velvet Room,Hip-Hop,2010,245,99,0.68,0.63,0.57,134.13
+T0760,Paper Roads,Nova Lane,Pop,2006,234,112,0.73,0.68,0.01,45.15
+T0761,Lost Echoes,Static Bloom,Hip-Hop,2005,284,106,0.79,0.48,0.37,34.96
+T0762,Broken Echoes,June Harbor,Acoustic,2012,253,102,0.35,0.13,1,45.18
+T0763,Silent Skyline,Velvet Room,Hip-Hop,2019,199,93,0.76,0.33,0.69,181.74
+T0764,Electric Dreams,Pixelhead,EDM,2015,198,130,0.97,0.44,0.65,203.48
+T0765,Broken Waves,Marlo,Acoustic,2015,190,109,0.47,0.31,0.65,206.69
+T0766,Lost Static,Orbit Kids,Rock,2023,192,107,0.52,0.87,0.26,26.33
+T0767,Summer Roads,Pixelhead,Acoustic,2011,224,102,0.32,0.48,0.35,37.26
+T0768,Neon Fire,Kai & The Comets,Pop,2005,219,133,0.57,0.74,0.09,108.96
+T0769,Electric Static,Ruby Saint,Hip-Hop,2010,221,104,0.71,0.9,0.01,105.88
+T0770,Sugar Roads,Lumen,EDM,2020,,111,0.84,0.77,0.41,258.81
+T0771,Golden Fire,The Paper Kites Club,Hip-Hop,2019,193,100,0.63,0.45,0.45,57.68
+T0772,Midnight Roads,DJ Mango,Indie,2024,126,92,0.47,0.59,0.56,66.76
+T0773,Paper Waves,Velvet Room,Hip-Hop,2010,171,83,0.63,0.39,0.65,55.4
+T0774,Golden Rain,Pixelhead,Hip-Hop,2007,229,92,0.57,0.44,0.42,23.97
+T0775,Golden Waves,Lumen,R&B,2010,179,88,0.8,0.79,0.27,195.94
+T0776,Electric Fire,June Harbor,Rock,2008,287,102,0.43,0.53,0.59,137.2
+T0777,Lost Skyline,Orbit Kids,R&B,2008,,88,0.66,0.65,0.35,110.14
+T0778,Paper Dreams,Marlo,Rock,2024,118,129,0.34,0.63,0.25,30.65
+T0779,Midnight Skyline,Marlo,R&B,2017,223,86,0.61,0.56,0.26,33.74
+T0780,Golden Skyline,Velvet Room,EDM,2006,241,116,0.6,0.52,0.38,252.34
+T0781,Velvet Rain,Marlo,Acoustic,2010,255,102,0.3,0.35,0.77,9.66
+T0782,Neon Static,Lumen,Indie,2010,226,101,0.52,0.27,0.81,62.22
+T0783,Golden Signals,The Paper Kites Club,Rock,2024,234,109,0.48,0.4,0.66,21.27
+T0784,Velvet Hearts,Nova Lane,Pop,2011,224,112,0.71,0.87,0.07,102.78
+T0785,Neon Signals,Static Bloom,Indie,2013,200,97,0.52,0.76,0.11,223.22
+T0786,Silent Rain,Kai & The Comets,Hip-Hop,2020,211,100,0.75,0.62,0.46,270.91
+T0787,Lost Tides,Marlo,Pop,2019,212,112,0.69,0.39,0.57,56.32
+T0788,Sugar Waves,Orbit Kids,EDM,2020,268,122,0.75,0.71,0.4,65.5
+T0789,Midnight Signals,Kai & The Comets,Pop,2008,227,102,0.74,0.68,0.17,86.16
+T0790,Broken Static,Orbit Kids,Pop,2016,260,125,0.62,0.65,0.37,308.27
+T0791,Midnight Waves,June Harbor,Hip-Hop,2005,201,99,0.7,0.7,0.2,90.14
+T0792,Neon Fire,Pixelhead,Indie,2012,269,115,0.62,0.62,0.61,182.42
+T0793,Electric Roads,Marlo,EDM,2011,242,114,0.84,0.63,0.66,341.42
+T0794,Lost Lights,June Harbor,Rock,2021,142,136,0.5,0.62,0.6,127.23
+T0795,Summer Waves,Nova Lane,Rock,2012,194,115,0.43,0.51,0.57,53.62
+T0796,Broken Lights,Pixelhead,Indie,2020,126,103,0.55,0.75,0.3,103.61
+T0797,Silent Roads,Orbit Kids,EDM,2016,194,130,0.86,0.81,0.25,358.99
+T0798,Paper Echoes,Nova Lane,Rock,2017,263,120,0.56,0.58,0.42,24.61
+T0799,Golden Hearts,Orbit Kids,R&B,2019,165,110,0.74,0.46,0.49,225.41
+T0800,Midnight Waves,Ruby Saint,Hip-Hop,2012,208,87,0.77,0.83,0.38,129.69
+T0801,Wild Tides,Lumen,R&B,2005,237,87,0.66,0.7,0.41,114.27
+T0802,Broken Dreams,DJ Mango,Pop,2023,177,128,0.7,0.78,0.36,127.59
+T0803,Golden Tides,The Paper Kites Club,EDM,2023,155,117,0.61,0.74,0.2,73.26
+T0804,Summer Skyline,Lumen,Rock,2008,252,129,0.53,0.86,0.05,57.58
+T0805,Sugar Waves,The Paper Kites Club,Pop,2019,183,128,0.6,0.77,0.35,161.8
+T0806,Sugar Tides,Lumen,Rock,2023,160,105,0.57,0.59,0.59,253.45
+T0807,Wild Signals,DJ Mango,EDM,2024,192,133,0.98,0.48,0.37,194.73
+T0808,Broken Hearts,June Harbor,Rock,2011,177,141,0.53,0.66,0.42,85.89
+T0809,Velvet Rain,Nova Lane,Pop,2005,269,106,0.56,0.46,0.79,100.77
+T0810,Golden Echoes,Static Bloom,Pop,2021,176,118,0.65,0.43,0.64,25.95
+T0811,Lost Tides,Kai & The Comets,Pop,2015,228,135,0.73,0.64,0.35,
+T0812,Golden Fire,Marlo,EDM,2020,264,121,0.71,0.68,0.47,674.2
+T0813,Wild Dreams,Lumen,Indie,2008,244,126,0.47,0.36,0.72,34.5
+T0814,Electric Tides,Ruby Saint,Indie,2022,170,95,0.67,0.35,0.6,140.09
+T0815,Golden Waves,Lumen,EDM,2023,175,125,0.83,0.64,0.42,53.83
+T0816,Lost Signals,Lumen,Hip-Hop,2012,231,79,0.66,0.66,0.25,87.05
+T0817,Paper Rain,Orbit Kids,Hip-Hop,2008,260,97,0.67,0.97,0.1,198.83
+T0818,Sugar Rain,Static Bloom,Indie,2025,152,84,0.62,0.58,0.23,247.89
+T0819,Wild Lights,The Paper Kites Club,Indie,2015,235,102,0.65,0.65,0.45,385.05
+T0820,Wild Waves,Nova Lane,Acoustic,2018,184,102,0.48,0.22,0.73,33.5
+T0821,Sugar Signals,Ruby Saint,Hip-Hop,2021,164,89,0.67,0.52,0.59,133.84
+T0822,Silent Skyline,Orbit Kids,Rock,2012,241,134,0.48,0.91,0,197.67
+T0823,Midnight Waves,June Harbor,Hip-Hop,2015,271,98,0.74,0.66,0.35,109.49
+T0824,Wild Hearts,Marlo,Acoustic,2018,237,83,0.39,0.32,0.54,75.16
+T0825,Electric Tides,Marlo,EDM,2012,233,108,0.88,0.54,0.51,387.1
+T0826,Sugar Roads,Ruby Saint,Rock,2010,273,118,0.52,0.67,0.3,31.72
+T0827,Wild Dreams,Static Bloom,EDM,2024,182,135,0.9,0.57,0.51,1015.48
+T0828,Wild Hearts,Lumen,Indie,2015,264,96,0.66,0.48,0.68,70.06
+T0829,Velvet Rain,June Harbor,Pop,2009,191,116,0.98,0.81,0.13,433.49
+T0830,Wild Static,Nova Lane,Pop,2009,245,95,0.82,0.77,0,677.98
+T0831,Silent Dreams,Ruby Saint,Pop,2023,161,124,0.66,0.44,0.73,192.25
+T0832,Summer Waves,Pixelhead,Rock,2011,244,126,0.25,0.57,0.4,72.07
+T0833,Broken Tides,Marlo,Indie,2024,174,109,0.77,0.58,0.15,108.84
+T0834,Summer Waves,Ruby Saint,Acoustic,2024,247,122,0.48,0.22,0.73,14.11
+T0835,Sugar Waves,June Harbor,Indie,2024,220,112,0.46,0.67,0.16,85.71
+T0836,Wild Tides,Velvet Room,Pop,2013,214,120,0.65,0.59,0.35,37.71
+T0837,Paper Static,Marlo,Hip-Hop,2005,237,126,0.94,0.77,0,58.32
+T0838,Velvet Rain,Ruby Saint,Indie,2013,239,104,0.79,0.62,0.47,571.05
+T0839,Velvet Rain,Nova Lane,Acoustic,2016,211,80,0.35,0.44,0.67,38.83
+T0840,Velvet Skyline,Marlo,EDM,2017,169,128,0.83,0.79,0.33,157.83
+T0841,Velvet Lights,Velvet Room,Indie,2005,200,123,0.64,0.69,0.08,20.63
+T0842,Summer Fire,Static Bloom,Rock,2013,267,135,0.35,0.15,0.99,8.2
+T0843,Neon Static,Orbit Kids,Hip-Hop,2022,203,87,0.82,0.44,0.5,111.06
+T0844,Golden Roads,DJ Mango,Hip-Hop,2014,192,100,0.81,0.62,0.39,203.27
+T0845,Golden Lights,Orbit Kids,R&B,2012,238,89,0.5,0.42,0.74,259.5
+T0846,Summer Lights,Nova Lane,Hip-Hop,2010,266,104,0.81,0.45,0.43,410.15
+T0847,Neon Roads,June Harbor,EDM,2013,230,127,0.7,0.62,0.24,65.66
+T0848,Lost Lights,Pixelhead,Pop,2014,255,126,0.56,0.69,0.22,57.1
+T0849,Sugar Fire,Orbit Kids,R&B,2023,160,102,0.57,0.52,0.52,259.92
+T0850,Wild Skyline,June Harbor,Acoustic,2016,247,101,0.67,0.34,0.68,211.1
+T0851,Silent Static,Kai & The Comets,Rock,2024,165,110,0.5,0.67,0.28,161.66
+T0852,Electric Dreams,Orbit Kids,EDM,2009,207,120,0.71,0.53,0.36,291.54
+T0853,Neon Hearts,Ruby Saint,Indie,2018,194,121,0.65,0.29,0.66,105.95
+T0854,Silent Signals,Kai & The Comets,Rock,2011,241,122,0.5,0.59,0.37,36.57
+T0855,Midnight Roads,Pixelhead,Acoustic,2016,275,94,0.4,0.16,0.93,40.72
+T0856,Wild Waves,Pixelhead,Rock,2012,210,119,0.5,0.46,0.5,
+T0857,Neon Signals,The Paper Kites Club,EDM,2006,281,133,0.67,0.6,0.27,58.22
+T0858,Golden Lights,Nova Lane,Hip-Hop,2007,293,101,0.95,0.51,0.57,299.96
+T0859,Neon Hearts,Marlo,Pop,2025,221,107,0.66,0.31,0.75,52.63
+T0860,Electric Waves,Lumen,Rock,2007,194,145,0.3,0.67,0.13,16.07
+T0861,Sugar Dreams,Marlo,Hip-Hop,2007,212,83,0.83,0.67,0.27,435.56
+T0862,Velvet Tides,Orbit Kids,Hip-Hop,2010,243,83,0.8,0.99,0,169.51
+T0863,Electric Signals,Kai & The Comets,Pop,2024,178,115,0.72,0.86,0.33,510.11
+T0864,Lost Hearts,Kai & The Comets,Rock,2020,198,120,0.53,0.66,0.29,134.35
+T0865,Wild Hearts,Velvet Room,Rock,2007,247,133,0.26,0.45,0.67,33.86
+T0866,Sugar Echoes,DJ Mango,Hip-Hop,2019,165,99,0.72,0.47,0.67,41.72
+T0867,Paper Signals,Velvet Room,Pop,2017,226,107,0.55,0.39,0.73,58.96
+T0868,Summer Roads,The Paper Kites Club,Rock,2007,267,125,0.63,0.62,0.32,39.84
+T0869,Lost Dreams,Static Bloom,R&B,2016,209,89,0.69,0.75,0.3,147.92
+T0870,Silent Waves,Ruby Saint,Indie,2008,256,116,0.46,0.46,0.66,11.45
+T0871,Silent Lights,DJ Mango,Hip-Hop,2010,284,97,0.8,0.82,0.21,109.2
+T0872,Sugar Signals,Orbit Kids,Rock,2023,173,128,0.76,0.55,0.48,205.69
+T0873,Lost Roads,June Harbor,Indie,2024,193,114,0.44,0.4,0.4,78.95
+T0874,Neon Lights,Nova Lane,Pop,2007,275,124,0.75,0.67,0.5,123.13
+T0875,Wild Rain,Pixelhead,Rock,2017,179,109,0.58,0.68,0.32,100.7
+T0876,Sugar Static,Nova Lane,Rock,2018,189,127,0.46,0.68,0.44,46.93
+T0877,Midnight Dreams,Static Bloom,Rock,2015,273,108,0.46,0.51,0.58,44.65
+T0878,Summer Echoes,Pixelhead,Acoustic,2011,255,63,0.57,0.37,0.67,26.16
+T0879,Paper Static,Velvet Room,Acoustic,2011,262,77,0.37,0.27,0.82,57.38
+T0880,Silent Tides,DJ Mango,Indie,2014,253,115,0.18,0.6,0.25,25.12
+T0881,Electric Lights,Pixelhead,R&B,2025,176,86,0.8,0.79,0.27,355.84
+T0882,Wild Signals,DJ Mango,Pop,2020,198,122,0.66,0.44,0.84,183.1
+T0883,Lost Lights,Pixelhead,Acoustic,2023,129,117,0.55,0.65,0.17,311.56
+T0884,Sugar Fire,DJ Mango,EDM,2010,219,139,0.98,0.6,0.24,
+T0885,Golden Echoes,DJ Mango,Rock,2022,183,112,0.33,0.52,0.38,36.0
+T0886,Broken Hearts,Ruby Saint,Hip-Hop,2011,232,93,0.84,0.33,0.75,120.11
+T0887,Summer Hearts,Pixelhead,Rock,2022,251,111,0.63,0.56,0.26,32.71
+T0888,Golden Fire,Nova Lane,Indie,2010,204,98,0.54,0.4,0.73,75.99
+T0889,Summer Tides,Orbit Kids,Acoustic,2006,244,114,0.37,0.13,0.88,35.17
+T0890,Wild Tides,Velvet Room,Pop,2008,232,116,0.8,0.62,0.44,1302.7
+T0891,Wild Roads,Orbit Kids,EDM,2009,258,120,0.57,0.43,0.98,54.13
+T0892,Golden Fire,Nova Lane,Rock,2018,141,102,0.37,0.86,0.12,93.37
+T0893,Lost Roads,The Paper Kites Club,Rock,2005,287,119,0.37,0.71,0.15,45.33
+T0894,Summer Dreams,June Harbor,EDM,2009,239,116,0.87,0.74,0.41,388.03
+T0895,Paper Lights,Pixelhead,Rock,2007,266,128,0.34,0.6,0.37,23.43
+T0896,Summer Skyline,Nova Lane,Pop,2008,209,121,0.79,0.32,0.83,146.32
+T0897,Broken Rain,Pixelhead,Acoustic,2021,217,99,0.57,0.42,0.42,33.38
+T0898,Golden Echoes,Static Bloom,Pop,2005,238,117,0.73,0.58,0.58,127.51
+T0899,Summer Signals,Nova Lane,R&B,2017,211,81,0.52,0.49,0.44,134.24
+T0900,Wild Skyline,Ruby Saint,Indie,2023,177,121,0.41,0.63,0.43,207.45
+T0901,Sugar Skyline,DJ Mango,Hip-Hop,2020,207,101,0.61,0.48,0.53,94.07
+T0902,Neon Echoes,The Paper Kites Club,Indie,2023,176,110,0.7,0.57,0.57,235.22
+T0903,Silent Dreams,Velvet Room,Pop,2024,187,102,0.42,0.75,0.07,1157.81
+T0904,Electric Lights,Kai & The Comets,Pop,2017,278,121,0.86,0.44,0.38,131.18
+T0905,Silent Roads,DJ Mango,R&B,2012,228,61,0.72,0.99,0.0,18.25
+T0906,Paper Static,Lumen,Hip-Hop,2005,210,89,0.66,0.72,0.28,132.64
+T0907,Wild Signals,DJ Mango,R&B,2025,137,109,0.62,0.86,0.02,156.4
+T0908,Golden Dreams,Kai & The Comets,EDM,2023,179,118,0.64,0.75,0.15,314.83
+T0909,Lost Signals,Marlo,Pop,2024,184,98,0.51,0.75,0.2,106.21
+T0910,Midnight Dreams,Kai & The Comets,Rock,2012,225,129,0.3,0.29,0.79,21.66
+T0911,Neon Roads,The Paper Kites Club,Indie,2023,247,116,0.38,0.59,0.35,17.99
+T0912,Velvet Tides,Lumen,Hip-Hop,2006,266,100,0.69,0.47,0.54,46.08
+T0913,Wild Tides,June Harbor,Pop,2018,228,118,0.88,0.45,0.39,141.64
+T0914,Golden Skyline,Static Bloom,Acoustic,2019,155,91,0.38,0.21,0.93,58.95
+T0915,Paper Hearts,Lumen,EDM,2022,182,130,0.6,0.6,0.31,105.34
+T0916,Midnight Roads,Nova Lane,Acoustic,2024,201,87,0.37,0.32,0.6,71.7
+T0917,Sugar Hearts,Pixelhead,R&B,2022,250,102,0.64,0.22,0.77,179.15
+T0918,Electric Waves,June Harbor,EDM,2024,210,128,0.82,0.67,0.28,226.43
+T0919,Sugar Rain,The Paper Kites Club,Acoustic,2008,247,88,0.34,0.11,0.95,30.69
+T0920,Paper Roads,Nova Lane,Pop,2018,196,97,0.86,0.71,0.24,335.14
+T0921,Summer Echoes,DJ Mango,Indie,2005,320,113,0.32,0.69,0.35,
+T0922,Midnight Fire,Ruby Saint,R&B,2020,200,94,0.61,0.63,0.34,
+T0923,Silent Rain,The Paper Kites Club,EDM,2017,217,105,0.67,0.9,0.16,495.57
+T0924,Midnight Tides,The Paper Kites Club,Acoustic,2020,162,107,0.43,0.28,0.77,124.84
+T0925,Summer Rain,The Paper Kites Club,Hip-Hop,2016,205,96,0.75,0.37,0.63,60.54
+T0926,Velvet Skyline,DJ Mango,Indie,2013,192,94,0.39,0.32,0.84,28.25
+T0927,Midnight Roads,The Paper Kites Club,Indie,2008,251,106,0.57,0.64,0.38,129.28
+T0928,Golden Skyline,Pixelhead,EDM,2016,205,119,0.9,0.64,0.31,192.44
+T0929,Electric Hearts,June Harbor,R&B,2017,223,90,0.64,0.67,0.42,87.14
+T0930,Wild Tides,Ruby Saint,R&B,2023,156,61,0.61,0.69,0.38,195.67
+T0931,Broken Signals,Nova Lane,Hip-Hop,2007,245,97,0.79,0.57,0.18,95.84
+T0932,Broken Hearts,Ruby Saint,Acoustic,2017,160,123,0.18,0.34,0.38,18.48
+T0933,Electric Waves,Lumen,R&B,2023,188,104,0.75,0.8,0.1,224.49
+T0934,Velvet Hearts,DJ Mango,Acoustic,2008,192,118,0.47,0.26,0.85,20.95
+T0935,Midnight Rain,June Harbor,Indie,2024,167,102,0.32,0.67,0.21,66.44
+T0936,Wild Dreams,Marlo,Acoustic,2008,263,95,0.48,0.4,0.73,139.72
+T0937,Velvet Skyline,Lumen,Indie,2020,218,106,0.63,0.83,0.16,30.21
+T0938,Midnight Fire,Orbit Kids,Indie,2025,181,111,0.59,0.48,0.47,74.02
+T0939,Broken Signals,June Harbor,R&B,2007,295,84,0.62,0.39,0.65,124.18
+T0940,Wild Signals,June Harbor,Hip-Hop,2005,220,68,0.58,0.46,0.57,17.93
+T0941,Summer Signals,June Harbor,R&B,2009,203,112,0.56,0.65,0.53,114.63
+T0942,Wild Dreams,The Paper Kites Club,Hip-Hop,2018,265,70,0.77,0.53,0.53,294.92
+T0943,Lost Fire,Velvet Room,R&B,2021,213,80,0.61,0.71,0.27,227.18
+T0944,Silent Fire,The Paper Kites Club,Acoustic,2025,126,78,0.3,0.36,0.54,27.19
+T0945,Wild Tides,Marlo,R&B,2021,216,93,0.57,0.67,0.3,64.78
+T0946,Neon Static,June Harbor,R&B,2010,276,78,0.77,0.88,0.06,107.26
+T0947,Broken Signals,Kai & The Comets,Rock,2007,266,131,0.53,0.4,0.6,57.17
+T0948,Golden Signals,Velvet Room,Acoustic,2008,176,117,0.43,0.56,0.4,41.97
+T0949,Sugar Rain,The Paper Kites Club,Indie,2014,246,103,0.45,0.46,0.47,54.51
+T0950,Silent Signals,Nova Lane,Pop,2015,196,116,0.64,0.54,0.46,195.45
+T0951,Golden Waves,Lumen,Indie,2024,215,117,0.51,0.63,0.57,107.5
+T0952,Sugar Fire,June Harbor,EDM,2018,229,136,0.78,0.47,0.39,148.83
+T0953,Sugar Dreams,Orbit Kids,Indie,2025,183,98,0.56,0.54,0.6,136.08
+T0954,Velvet Tides,Marlo,Acoustic,2011,279,98,0.41,0.28,0.85,85.68
+T0955,Electric Echoes,DJ Mango,R&B,2019,208,104,0.75,0.54,0.52,313.83
+T0956,Neon Skyline,Lumen,Pop,2022,229,128,0.77,0.67,0.44,427.86
+T0957,Silent Waves,Nova Lane,Acoustic,2015,204,94,0.21,0.14,0.79,28.16
+T0958,Neon Dreams,DJ Mango,Rock,2016,227,131,0.45,0.35,0.87,74.98
+T0959,Silent Hearts,Marlo,Rock,2017,287,119,0.66,0.91,0,193.54
+T0960,Midnight Static,Marlo,Hip-Hop,2020,135,88,0.68,0.6,0.43,100.46
+T0961,Golden Lights,Lumen,Pop,2015,210,112,0.74,0.41,0.76,53.09
+T0962,Velvet Echoes,June Harbor,EDM,2014,189,121,0.74,0.57,0.38,91.48
+T0963,Velvet Tides,Marlo,Hip-Hop,2024,189,100,0.57,0.56,0.3,138.11
+T0964,Silent Hearts,Static Bloom,EDM,2008,276,116,0.69,0.66,0.5,201.2
+T0965,Silent Hearts,Orbit Kids,R&B,2005,261,92,0.78,0.65,0.58,154.39
+T0966,Golden Static,The Paper Kites Club,EDM,2011,277,100,0.73,0.7,0.57,147.77
+T0967,Paper Waves,Pixelhead,Hip-Hop,2015,209,81,0.69,0.55,0.49,66.04
+T0968,Silent Tides,Kai & The Comets,Hip-Hop,2007,221,89,0.67,0.43,0.66,84.81
+T0969,Electric Waves,DJ Mango,Rock,2007,266,137,0.49,0.65,0.28,95.39
+T0970,Lost Rain,Velvet Room,EDM,2022,128,132,0.69,0.36,0.52,115.43
+T0971,Lost Echoes,Marlo,Indie,2012,267,101,0.56,0.46,0.49,47.19
+T0972,Midnight Roads,June Harbor,Hip-Hop,2017,228,104,0.76,0.53,0.47,102.48
+T0973,Broken Rain,Ruby Saint,Hip-Hop,2021,180,83,0.45,0.54,0.54,75.87
+T0974,Midnight Signals,Lumen,Pop,2010,205,127,0.84,0.52,0.63,143.61
+T0975,Lost Static,DJ Mango,EDM,2014,235,127,0.93,0.68,0.4,535.71
+T0976,Silent Tides,Nova Lane,Rock,2024,155,122,0.61,0.51,0.41,73.97
+T0977,Velvet Signals,DJ Mango,R&B,2009,165,89,0.76,0.95,0.13,76.35
+T0978,Lost Tides,Static Bloom,Indie,2011,174,120,0.69,0.64,0.39,87.72
+T0979,Electric Fire,Orbit Kids,Rock,2018,207,147,0.6,0.93,0,270.1
+T0980,Paper Rain,Velvet Room,Acoustic,2016,182,98,0.34,0.44,0.58,55.3
+T0981,Midnight Waves,Marlo,Acoustic,2017,220,109,0.58,0.36,0.77,156.23
+T0982,Midnight Rain,Orbit Kids,Hip-Hop,2025,191,102,0.77,0.4,0.58,165.88
+T0983,Broken Fire,DJ Mango,Indie,2024,224,102,0.44,0.91,0.46,65.13
+T0984,Wild Tides,Ruby Saint,Acoustic,2005,206,101,0.57,0.05,0.96,53.35
+T0985,Silent Signals,Nova Lane,Acoustic,2018,215,106,0.35,0.29,0.53,16.15
+T0986,Lost Hearts,The Paper Kites Club,Acoustic,2022,180,108,0.45,0.42,0.85,27.67
+T0987,Golden Tides,Velvet Room,R&B,2019,,89,0.43,0.6,0.47,67.99
+T0988,Silent Rain,Pixelhead,EDM,2012,213,130,0.98,0.66,0.33,200.02
+T0989,Midnight Static,Marlo,EDM,2025,235,121,0.71,0.68,0.12,130.28
+T0990,Silent Hearts,Static Bloom,EDM,2021,228,118,0.67,0.66,0.31,504.25
+T0991,Silent Tides,Pixelhead,Acoustic,2013,231,92,0.38,0.05,0.84,6.24
+T0992,Broken Dreams,Pixelhead,R&B,2010,214,91,0.61,0.6,0.45,123.6
+T0993,Summer Tides,June Harbor,Indie,2012,279,119,0.64,0.53,0.41,512.03
+T0994,Silent Signals,DJ Mango,Pop,2011,303,113,0.67,0.31,0.63,71.94
+T0995,Electric Tides,Orbit Kids,EDM,2018,232,125,0.89,0.58,0.54,246.9
+T0996,Electric Skyline,Orbit Kids,EDM,2018,193,141,0.91,0.65,0.3,163.61
+T0997,Midnight Tides,Static Bloom,R&B,2015,211,96,0.73,0.67,0.45,476.95
+T0998,Electric Signals,Ruby Saint,Hip-Hop,2022,165,60,0.73,0.52,0.58,131.72
+T0999,Velvet Hearts,Pixelhead,R&B,2009,227,112,0.64,0.8,0.14,45.42
+T1000,Golden Static,Velvet Room,Rock,2022,179,114,0.66,0.59,0.37,78.92
