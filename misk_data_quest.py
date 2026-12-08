@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pandas as pd
 import streamlit as st
 
@@ -10,7 +12,8 @@ st.caption("By Misk · Dataset: Music Tracks")
 # 2. LOAD THE DATA
 @st.cache_data
 def load_data():
-    return pd.read_csv("music_tracks.csv")
+    csv_path = Path(__file__).resolve().parent / "music_tracks.csv"
+    return pd.read_csv(csv_path)
 
 df = load_data()
 with st.expander("Peek at the raw data"):
@@ -88,5 +91,9 @@ with col4:
 
 # 5. THE ANSWER
 st.header("The answer")
-st.success("Yes, EDM songs averaged 249.6 million streams while Acoustic songs averaged 56.2 million. This shows music genre does affect the number of streams.")
+st.success(
+    "In this dataset, EDM tracks averaged 249.6 million streams, compared with 56.2 million "
+    "for Acoustic tracks. This shows an association between genre and streams, but does not "
+    "prove that genre causes more streams."
+)
 
